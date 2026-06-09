@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="{{ lang or 'fr' }}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}{{ site.title }}{% endblock %}</title>
+<link rel="stylesheet" href="{{ rel }}retro.css">
+<!-- KaTeX (math). Renders client-side; nothing to install. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+{% block head %}{% endblock %}
+</head>
+<body{% if body_class %} class="{{ body_class }}"{% endif %}>
+
+<table class="page" cellpadding="6" cellspacing="4">
+<colgroup><col class="col-nav"><col class="col-main"></colgroup>
+<tbody>
+
+  <tr>
+    <td class="masthead" colspan="2">
+<pre class="term"><span class="prompt">$</span> whoami
+<span class="out">&gt; yacine bekka</span>
+<span class="prompt">$</span> cat /etc/motd
+<span class="out">&gt; {% if lang == 'en' %}personal site &mdash; notes, projects, experiments{% else %}carnet personnel &mdash; notes, projets, exp&eacute;rimentations{% endif %}</span>
+<span class="prompt">$</span> ls ~/
+<span class="out">{% if lang == 'en' %}home/   blog/   portfolio/   contact/{% else %}accueil/   blog/   portfolio/   contact/{% endif %}</span>
+<span class="prompt">$</span> <span class="cursor">_</span></pre>
+    </td>
+  </tr>
+
+  <tr>
+    <td class="nav" valign="top">
+      <p class="navhd">{% if lang == 'en' %}Navigation{% else %}Navigation{% endif %}</p>
+      <ul>
+        {% if lang == 'en' %}
+          {% set navitems = [('home','Home','en/index.html'),('blog','Blog','blog.html'),('projects','Portfolio','en/projects.html'),('contact','Contact','en/contact.html')] %}
+        {% else %}
+          {% set navitems = [('home','Accueil','index.html'),('blog','Blog','blog.html'),('projects','Portfolio','projects.html'),('contact','Contact','contact.html')] %}
+        {% endif %}
+        {% for key,label,href in navitems %}
+          {% if active == key %}<li class="here"><span>{{ label }}</span></li>
+          {% else %}<li><a href="{{ rel }}{{ href }}">{{ label }}</a></li>{% endif %}
+        {% endfor %}
+      </ul>
+      <p class="navhd">{% if lang == 'en' %}Elsewhere{% else %}Ailleurs{% endif %}</p>
+      <ul>
+        <li><a href="{{ site.github }}">GitHub</a></li>
+        <li><a href="{{ site.linkedin }}">LinkedIn</a></li>
+        <li><a href="{{ site.youtube }}">YouTube</a></li>
+      </ul>
+      {% if lang_swap_href %}
+      <p class="navhd">{% if lang == 'en' %}Language{% else %}Langue{% endif %}</p>
+      <p class="lang-toggle">
+        {% if lang == 'en' %}
+          <span class="here">EN</span> &middot; <a href="{{ lang_swap_href }}">FR</a>
+        {% else %}
+          <span class="here">FR</span> &middot; <a href="{{ lang_swap_href }}">EN</a>
+        {% endif %}
+      </p>
+      {% endif %}
+    </td>
+
+    <td class="main" valign="top">
+      {% block content %}{% endblock %}
+    </td>
+  </tr>
+
+  <tr>
+    <td class="foot" colspan="2">
+      {% if lang == 'en' %}
+        Updated: {{ site.year }} &middot; &copy; 2022&ndash;{{ site.year }} {{ site.title }}
+      {% else %}
+        Mise &agrave; jour&nbsp;: {{ site.year }} &middot; &copy; 2022&ndash;{{ site.year }} {{ site.title }}
+      {% endif %}
+    </td>
+  </tr>
+
+</tbody></table>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  if (typeof renderMathInElement === "function") {
+    renderMathInElement(document.body, {
+      delimiters: [
+        {left: "\\[", right: "\\]", display: true},
+        {left: "$$", right: "$$", display: true},
+        {left: "\\(", right: "\\)", display: false},
+        {left: "$",  right: "$",  display: false}
+      ],
+      ignoredTags: ["script", "noscript", "style", "textarea", "pre", "code"],
+      throwOnError: false
+    });
+  }
+});
+</script>
+{% block body_end %}{% endblock %}
+</body>
+</html>

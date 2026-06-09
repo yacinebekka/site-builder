@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ post.title }} &mdash; {{ site.title }}{% endblock %}
+{% block content %}
+<h1>{{ post.title }}</h1>
+<p class="entry-meta">{{ post.date_str }} &middot; {{ post.reading_time }} min{% for c in post.categories %} &middot; {{ c }}{% endfor %}</p>
+<div class="post-body">
+{{ post.html | safe }}
+</div>
+<p class="links" style="margin-top:1.6rem">&#9664;&nbsp;<a href="{{ rel }}blog.html">retour au blog</a></p>
+{% endblock %}

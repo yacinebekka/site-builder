@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Blog &mdash; {{ site.title }}{% endblock %}
+{% block content %}
+<h2>Blog</h2>
+<p class="muted">Notes, projets et r&eacute;flexions au fil de l'eau.</p>
+
+<div class="filters">
+  <button class="cat active" data-filter="all">All ({{ total }})</button>
+  {% for c, n in cat_counts.items() %}
+  <button class="cat" data-filter="{{ c }}">{{ c }} ({{ n }})</button>
+  {% endfor %}
+</div>
+
+<ul class="listing">
+  {% for post in posts %}
+  <li data-cats="{{ post.categories | join('|') }}">
+    <a class="listing-title" href="{{ rel }}blog/{{ post.slug }}.html">{{ post.title }}</a>
+    <span class="listing-meta">{{ post.reading_time }} min &middot; {{ post.date_str }}</span>
+  </li>
+  {% endfor %}
+</ul>
+{% endblock %}
+
+{% block body_end %}
+<script>
+/* the only JavaScript on the site: a graceful category filter.
+   With JS off, every post simply stays visible. */
+(function () {
+  var btns  = document.querySelectorAll(".filters .cat");
+  var items = document.querySelectorAll(".listing li");
+  btns.forEach(function (b) {
+    b.addEventListener("click", function () {
+      btns.forEach(function (x) { x.classList.remove("active"); });
+      b.classList.add("active");
+      var f = b.getAttribute("data-filter");
+      items.forEach(function (li) {
+        var cats = (li.getAttribute("data-cats") || "").split("|");
+        li.style.display = (f === "all" || cats.indexOf(f) > -1) ? "" : "none";
+      });
+    });
+  });
+})();
+</script>
+{% endblock %}

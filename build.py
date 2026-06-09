@@ -1,0 +1,200 @@
+#!/usr/bin/env python3
+"""
+build.py — a tiny static blog builder you own.
+
+Markdown (+ LaTeX) in, retro-themed HTML out. No framework lock-in.
+  - reads posts/*.md  (YAML front matter + markdown body, math in $...$ / $$...$$)
+  - reads content/index.md, projects.md, contact.md  (the static pages)
+  - renders math with KaTeX (client side, via CDN) — protected from markdown by arithmatex
+  - auto-builds the blog listing + category filter (no manual reindexing, ever)
+  - writes everything to _site/
+
+Usage:  pip install -r requirements.txt  &&  python build.py
+"""
+import re, shutil, datetime, pathlib
+import yaml, markdown
+from jinja2 import Environment, FileSystemLoader, select_autoescape
+
+ROOT        = pathlib.Path(__file__).parent
+OUT         = ROOT / "_site"
+POSTS_DIR   = ROOT / "posts"
+CONTENT_DIR = ROOT / "content"
+STATIC_DIR  = ROOT / "static"
+TPL_DIR     = ROOT / "templates"
+
+# --- edit these to taste -------------------------------------------------
+SITE = {
+    "title":    "Yacine Bekka",
+    "github":   "https://github.com/yacinebekka",
+    "linkedin": "https://www.linkedin.com/in/yacine-bekka/",
+    "youtube":  "https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw",
+    "year":     datetime.date.today().year,
+}
+# ------------------------------------------------------------------------
+
+MD_EXTENSIONS = ["pymdownx.arithmatex", "extra", "sane_lists", "smarty"]
+MD_CONFIG     = {"pymdownx.arithmatex": {"generic": True}}  # math -> \(..\) / \[..\], safe from markdown
+
+env = Environment(loader=FileSystemLoader(str(TPL_DIR)),
+                  autoescape=select_autoescape(["html"]))
+
+
+def normalize_display_math(text: str) -> str:
+    """Pandoc/arithmatex needs `$$...$$` on its own paragraph (blank line
+    above and below). Obsidian is much looser — math can start mid-sentence,
+    two display blocks can be glued with `$$$$`, and prose can follow `$$`
+    immediately. This walks the text and inserts blank-line padding around
+    every open/close `$$`, ignoring fenced code blocks."""
+    out, i, n = [], 0, len(text)
+    in_math = False
+    in_fence = False
+    while i < n:
+        at_line_start = (i == 0) or (text[i - 1] == '\n')
+        if at_line_start and text[i:i + 3] == "```":
+            in_fence = not in_fence
+            nl = text.find("\n", i)
+            if nl == -1:
+                out.append(text[i:]); break
+            out.append(text[i:nl + 1]); i = nl + 1; continue
+        if not in_fence and text[i:i + 2] == "$$":
+            out.append("\n\n$$" if not in_math else "$$\n\n")
+            in_math = not in_math
+            i += 2; continue
+        out.append(text[i]); i += 1
+    return "".join(out)
+
+
+_LIST_RE   = re.compile(r"^(\s*>?\s*)([-*+]|\d+\.)\s+\S")
+_BQ_PREFIX = re.compile(r"^(\s*>\s?)")
+_FENCE_RE  = re.compile(r"^\s*```")
+
+
+def normalize_lists(text: str) -> str:
+    """Insert a blank line before list items that follow prose.
+    Python-Markdown needs a blank separator to start a list; many sources
+    written in Obsidian / loose markdown have prose immediately followed by
+    `- item`. Handles plain context and blockquotes (`> `) alike."""
+    lines = text.splitlines()
+    out = []
+    in_fence = False
+    for line in lines:
+        if _FENCE_RE.match(line):
+            in_fence = not in_fence
+            out.append(line); continue
+        if in_fence:
+            out.append(line); continue
+        if _LIST_RE.match(line) and out:
+            prev = out[-1]
+            # Effective content after stripping any blockquote markers
+            prev_content = re.sub(r"^\s*>+\s*", "", prev).strip()
+            if prev_content and not _LIST_RE.match(prev):
+                bq = _BQ_PREFIX.match(line)
+                out.append(bq.group(1).rstrip() if bq else "")
+        out.append(line)
+    suffix = "\n" if text.endswith("\n") else ""
+    return "\n".join(out) + suffix
+
+
+def md_to_html(text: str) -> str:
+    text = normalize_display_math(text)
+    text = normalize_lists(text)
+    return markdown.Markdown(extensions=MD_EXTENSIONS,
+                             extension_configs=MD_CONFIG).convert(text)
+
+
+def split_front_matter(raw: str):
+    if raw.lstrip().startswith("---"):
+        parts = raw.split("---", 2)
+        if len(parts) == 3:
+            return (yaml.safe_load(parts[1]) or {}), parts[2]
+    return {}, raw
+
+
+def reading_time(text: str) -> int:
+    return max(1, round(len(re.findall(r"\w+", text)) / 200))
+
+
+def parse_date(v):
+    if isinstance(v, datetime.datetime): return v.date()
+    if isinstance(v, datetime.date):     return v
+    if isinstance(v, str):
+        for f in ("%Y-%m-%d", "%Y/%m/%d", "%d-%m-%Y", "%m/%d/%Y", "%b %d, %Y"):
+            try: return datetime.datetime.strptime(v.strip(), f).date()
+            except ValueError: pass
+    return datetime.date(1970, 1, 1)
+
+
+def load_posts():
+    posts = []
+    for p in sorted(POSTS_DIR.glob("*.md")):
+        meta, body = split_front_matter(p.read_text(encoding="utf-8"))
+        cats = meta.get("categories") or []
+        if isinstance(cats, str):
+            cats = [cats]
+        d = parse_date(meta.get("date"))
+        posts.append({
+            "slug":         p.stem,
+            "title":        meta.get("title", p.stem),
+            "date":         d,
+            "date_str":     d.strftime("%b %d, %Y"),
+            "categories":   cats,
+            "reading_time": reading_time(body),
+            "html":         md_to_html(body),
+        })
+    posts.sort(key=lambda x: x["date"], reverse=True)
+    return posts
+
+
+def render(tpl: str, out_rel: str, **ctx):
+    rel = "../" * out_rel.count("/")            # relative prefix back to site root
+    html = env.get_template(tpl).render(site=SITE, rel=rel, **ctx)
+    dest = OUT / out_rel
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(html, encoding="utf-8")
+
+
+def build():
+    if OUT.exists():
+        shutil.rmtree(OUT)
+    OUT.mkdir(parents=True)
+    if STATIC_DIR.exists():
+        shutil.copytree(STATIC_DIR, OUT, dirs_exist_ok=True)   # retro.css, profile.jpg, ...
+
+    posts = load_posts()
+    for post in posts:
+        render("post.html", f"blog/{post['slug']}.html", active="blog", post=post, lang="fr")
+
+    cat_counts = {}
+    for post in posts:
+        for c in post["categories"]:
+            cat_counts[c] = cat_counts.get(c, 0) + 1
+    render("blog.html", "blog.html", active="blog", lang="fr", posts=posts,
+           cat_counts=dict(sorted(cat_counts.items())), total=len(posts))
+
+    # (src, out_rel, active, body_class, lang, lang_swap_href)
+    # lang_swap_href = relative path FROM the current page TO its translation;
+    # None = no language toggle shown.
+    pages = [
+        ("index.md",        "index.html",                 "home",     None, "fr", "en/index.html"),
+        ("projects.md",     "projects.html",              "projects", None, "fr", "en/projects.html"),
+        ("contact.md",      "contact.html",               "contact",  None, "fr", "en/contact.html"),
+        ("tr_yahtzee.md",   "TR - Yahtzee MCTS.html",     "projects", "tr", "en", None),
+        ("en/index.md",     "en/index.html",              "home",     None, "en", "../index.html"),
+        ("en/projects.md",  "en/projects.html",           "projects", None, "en", "../projects.html"),
+        ("en/contact.md",   "en/contact.html",            "contact",  None, "en", "../contact.html"),
+    ]
+    for src, out_rel, active, body_class, lang, lang_swap in pages:
+        f = CONTENT_DIR / src
+        if not f.exists():
+            continue
+        meta, body = split_front_matter(f.read_text(encoding="utf-8"))
+        render("page.html", out_rel, active=active, body_class=body_class,
+               lang=lang, lang_swap_href=lang_swap,
+               page_title=meta.get("title", ""), subtitle=meta.get("subtitle", ""),
+               content=md_to_html(body))
+
+    print(f"Built {len(posts)} posts + {len(pages)} pages -> {OUT}/")
+
+
+if __name__ == "__main__":
+    build()

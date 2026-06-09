@@ -1,0 +1,79 @@
+# yacine-site-builder
+
+A small Python static site generator for [yacinebekka.github.io](https://yacinebekka.github.io).
+Markdown (+ LaTeX) and a few Jinja templates in, retro-themed HTML out.
+No Quarto, no Node, just Python + four pip packages.
+
+## What it does
+
+- Reads `posts/*.md` (YAML front matter + markdown body, math in `$...$` / `$$...$$`).
+- Reads `content/{index,projects,contact}.md` + `content/en/{index,projects,contact}.md` (FR + EN pages).
+- Reads `content/tr_yahtzee.md` (the Yahtzee MCTS technical report).
+- Renders math with **KaTeX** (client-side, via CDN).
+- Auto-builds the blog listing + category filter (no manual reindexing).
+- Writes everything to `_site/`, with posts at `blog/<name>.html`.
+
+## Layout
+
+```
+build.py              the builder
+publish.sh            build + sync output into the yacinebekka.github.io repo
+requirements.txt
+templates/            Jinja2 templates (base.html, page.html, post.html, blog.html)
+static/               retro.css, profile.jpg, post images, TR figures, option-pricer/
+content/              index.md, projects.md, contact.md, tr_yahtzee.md
+content/en/           english translations of the three main pages
+posts/                post_0.md … post_58.md  (50 migrated blog posts)
+_site/                BUILD OUTPUT (git-ignored)
+```
+
+## Build it
+
+```bash
+pip install -r requirements.txt
+python build.py
+# preview locally:
+python -m http.server -d _site 8000   # http://localhost:8000
+```
+
+## Add a post
+
+Drop a file in `posts/`:
+
+```markdown
+---
+title: "My title"
+date: 2026-06-06
+categories: [Repost Linkedin]
+---
+
+Body in **markdown**, with inline math $e^{i\pi}+1=0$ or display:
+
+$$ \int_0^1 x^2 \, dx = \tfrac13 $$
+```
+
+Re-run `python build.py`. The listing and category counts update themselves.
+
+## Publish
+
+This repo holds the **source**. The live site is the built output committed
+to [yacinebekka/yacinebekka.github.io](https://github.com/yacinebekka/yacinebekka.github.io).
+
+`publish.sh` builds the site and syncs `_site/` into a sibling checkout of
+that repo. By default it expects the layout:
+
+```
+<parent>/
+  yacine-site-builder/        ← this repo
+  yacinebekka.github.io/      ← deploy repo, cloned next to this one
+```
+
+Usage:
+
+```bash
+./publish.sh                              # default sibling layout
+./publish.sh /path/to/yacinebekka.github.io
+```
+
+The script stages all changes in the deploy repo and prints the diff. You
+review and run `git commit && git push` from there.
