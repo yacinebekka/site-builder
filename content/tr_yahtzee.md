@@ -15,7 +15,6 @@ subtitle: "Technical report"
 
 In this technical report, we present the implementation and results of a lightweight Monte Carlo Tree Search (MCTS)-based autonomous agent for the game of Yahtzee, a dice game that involve both luck and strategy. The autonomous agent is designed to run entirely within an internet browser, requiring no backend support, and consistently achieves an average score of $154$ points. Additionally, we tested various combinations of MCTS hyperparameters and found that increasing the exploration constant $C$ had a small positive effect on score ($\text{p-value} \approx 1.8\times 10^{-6}$)
 
----
 # Introduction
 
 - Context
@@ -215,7 +214,6 @@ Given the results of the statistical analysis, we can conclude that the differen
 
 In terms of the goals of the project, being to have a lightweight autonomous Yahtzee agent capable of offering decent challenge and assistance to a human player, the results are also mitigated. While we have indeed succeeded in the implementation, the resulting average score of $154$ might be challenge for some player, it is far from the result of the optimal strategy for Yahtzee defined in previous work about this game. If we seek to improve the results, we could explore different approaches such as using Q-function approximation to enhance or even replace the MCTS algorithm.
 
----
 # References
 
 Yahtzee optimal strategy
