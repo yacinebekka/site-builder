@@ -12,6 +12,7 @@ Markdown (+ LaTeX) in, retro-themed HTML out. No framework lock-in.
 Usage:  pip install -r requirements.txt  &&  python build.py
 """
 import re, shutil, datetime, pathlib
+from urllib.parse import quote
 import yaml, markdown
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
@@ -33,6 +34,7 @@ SITE = {
     "code":     "https://github.com/yacinebekka/deployment-side-evals",
     "data":     "https://github.com/yacinebekka/ppi-datasets",
     "year":     datetime.date.today().year,
+    "base_url": "https://yacinebekka.github.io/",
 }
 # Posts shown under "Featured" on the blog, in this order (post file names).
 FEATURED = ["post_46", "post_7", "post_40", "post_57", "post_30"]
@@ -171,9 +173,23 @@ def evals_block(posts, lang, rel):
     return head + "\n\n" + "\n".join(items) + "\n"
 
 
-def render(tpl: str, out_rel: str, **ctx):
+def page_url(out_rel: str) -> str:
+    """Absolute URL of a built page (index.html -> its folder)."""
+    path = out_rel[:-len("index.html")] if out_rel.endswith("index.html") else out_rel
+    return SITE["base_url"] + quote(path)
+
+
+def render(tpl: str, out_rel: str, pair: str = None, **ctx):
+    """pair = out_rel of the same page in the other language, or None."""
     rel = "../" * out_rel.count("/")            # relative prefix back to site root
-    html = env.get_template(tpl).render(site=SITE, rel=rel, **ctx)
+    lang = ctx.get("lang", "fr")
+    alternates = []
+    if pair:
+        other = "fr" if lang == "en" else "en"
+        alternates = [(lang, page_url(out_rel)), (other, page_url(pair))]
+        ctx.setdefault("lang_swap_href", rel + pair)
+    html = env.get_template(tpl).render(site=SITE, rel=rel, canonical=page_url(out_rel),
+                                        alternates=alternates, **ctx)
     dest = OUT / out_rel
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding="utf-8")
@@ -189,7 +205,12 @@ def build():
     posts = load_posts()
     for post in posts:
         if not post["external"]:
-            render("post.html", f"blog/{post['slug']}.html", active="blog", post=post, lang=post["lang"])
+            year = post["date"].year
+            desc = (f"Post from {year} by Yacine Bekka, from the archive on data quality."
+                    if post["lang"] == "en" else
+                    f"Post de {year} par Yacine Bekka, dans les archives sur la qualité des données.")
+            render("post.html", f"blog/{post['slug']}.html", active="blog", post=post,
+                   lang=post["lang"], description=desc, og_type="article")
 
     evals    = [p for p in posts if p["section"] == "evals"]
     archive  = [p for p in posts if p["section"] != "evals"]
@@ -199,31 +220,32 @@ def build():
     for post in archive:
         for c in post["categories"]:
             cat_counts[c] = cat_counts.get(c, 0) + 1
-    render("blog.html", "blog.html", active="blog", lang="en", evals=evals, featured=featured,
+    render("blog.html", "blog.html", active="blog", lang="en",
+           description="Blog of Yacine Bekka: long texts on evals for LLM systems, and an archive of posts on data quality from 2022 to 2024.",
+           evals=evals, featured=featured,
            posts=archive, cat_counts=dict(sorted(cat_counts.items())), total=len(archive))
 
-    # (src, out_rel, active, body_class, lang, lang_swap_href)
-    # lang_swap_href = relative path FROM the current page TO its translation;
-    # None = no language toggle shown.
+    # (src, out_rel, active, body_class, lang, pair)
+    # pair = out_rel of the same page in the other language; None = no toggle.
     pages = [
         ("index.md",        "index.html",                 "home",     None, "fr", "en/index.html"),
         ("about.md",        "about.html",                 "about",    None, "fr", "en/about.html"),
         ("projects.md",     "projects.html",              "projects", None, "fr", "en/projects.html"),
         ("contact.md",      "contact.html",               "contact",  None, "fr", "en/contact.html"),
         ("tr_yahtzee.md",   "TR - Yahtzee MCTS.html",     "projects", "tr", "en", None),
-        ("en/index.md",     "en/index.html",              "home",     None, "en", "../index.html"),
-        ("en/about.md",     "en/about.html",              "about",    None, "en", "../about.html"),
-        ("en/projects.md",  "en/projects.html",           "projects", None, "en", "../projects.html"),
-        ("en/contact.md",   "en/contact.html",            "contact",  None, "en", "../contact.html"),
+        ("en/index.md",     "en/index.html",              "home",     None, "en", "index.html"),
+        ("en/about.md",     "en/about.html",              "about",    None, "en", "about.html"),
+        ("en/projects.md",  "en/projects.html",           "projects", None, "en", "projects.html"),
+        ("en/contact.md",   "en/contact.html",            "contact",  None, "en", "contact.html"),
     ]
-    for src, out_rel, active, body_class, lang, lang_swap in pages:
+    for src, out_rel, active, body_class, lang, pair in pages:
         f = CONTENT_DIR / src
         if not f.exists():
             continue
         meta, body = split_front_matter(f.read_text(encoding="utf-8"))
         body = body.replace(EVALS_SLOT, evals_block(posts, lang, rel="../" * out_rel.count("/")))
-        render("page.html", out_rel, active=active, body_class=body_class,
-               lang=lang, lang_swap_href=lang_swap,
+        render("page.html", out_rel, pair=pair, active=active, body_class=body_class,
+               lang=lang, description=meta.get("description", ""),
                page_title=meta.get("title", ""), subtitle=meta.get("subtitle", ""),
                content=md_to_html(body))
 

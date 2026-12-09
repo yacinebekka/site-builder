@@ -1,4 +1,5 @@
 ---
+description: "Yacine Bekka, data scientist indépendant en France. Je travaille sur les evals de systèmes LLM. Voici le cadre, le preprint, le code et les données."
 title: ""
 subtitle: ""
 ---

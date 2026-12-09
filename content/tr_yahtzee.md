@@ -1,6 +1,7 @@
 ---
 title: "Lightweight MCTS-based autonomous agent for Yahtzee"
 subtitle: "Technical report"
+description: "Technical report: a Monte Carlo Tree Search agent for Yahtzee, with a factorial experiment and a power analysis on two settings of the agent."
 ---
 
 

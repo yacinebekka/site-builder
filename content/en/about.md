@@ -1,4 +1,5 @@
 ---
+description: "About Yacine Bekka: from an apprenticeship in sales at 16 to data management, freelance work and degrees in mathematics and data science."
 title: "About"
 ---
 

@@ -4,6 +4,23 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>{% block title %}{{ site.title }}{% endblock %}</title>
+{%- set page_desc = description or (site.title ~ (', data scientist indépendant, France' if lang != 'en' else ', independent data scientist, France')) %}
+<meta name="description" content="{{ page_desc }}">
+<link rel="canonical" href="{{ canonical }}">
+{%- for hl, href in alternates %}
+<link rel="alternate" hreflang="{{ hl }}" href="{{ href }}">
+{%- endfor %}
+<meta property="og:type" content="{{ og_type or 'website' }}">
+<meta property="og:title" content="{{ self.title() | striptags }}">
+<meta property="og:description" content="{{ page_desc }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ site.base_url }}profile.jpg">
+<meta property="og:locale" content="{{ 'en_US' if lang == 'en' else 'fr_FR' }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@y_bekka">
+<meta name="twitter:title" content="{{ self.title() | striptags }}">
+<meta name="twitter:description" content="{{ page_desc }}">
+<meta name="twitter:image" content="{{ site.base_url }}profile.jpg">
 <link rel="stylesheet" href="{{ rel }}retro.css">
 <!-- KaTeX (math). Renders client-side; nothing to install. -->
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">

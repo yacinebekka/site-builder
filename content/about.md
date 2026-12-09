@@ -1,4 +1,5 @@
 ---
+description: "À propos de Yacine Bekka : d'un apprentissage dans la vente à 16 ans à la gestion de données, au freelance et à des diplômes en maths et en data science."
 title: "À propos"
 ---
 
