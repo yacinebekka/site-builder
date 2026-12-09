@@ -1,7 +1,7 @@
 ---
 title: "C'est quoi un data manager ?"
 date: 2023-04-27
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-datamanager-activity-7057239484794302464-PhiJ?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

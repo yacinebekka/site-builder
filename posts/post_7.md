@@ -1,7 +1,7 @@
 ---
 title: "Rules-based DQ control vs ML/AI based DQ control"
 date: 2023-01-24
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-ai-chatgpt-activity-7023560922568777728-2HoB?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

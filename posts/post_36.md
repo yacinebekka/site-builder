@@ -1,7 +1,7 @@
 ---
 title: "3 causes possibles de doublons dans un jeu de données"
 date: 2023-05-30
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datamanagement-data-activity-7069198262502617088-IW8t?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

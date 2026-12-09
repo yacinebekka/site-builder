@@ -10,7 +10,7 @@ La meilleure façon de me joindre :
 - **X :** [@y_bekka](https://x.com/y_bekka)
 - **GitHub :** [@yacinebekka](https://github.com/yacinebekka)
 - **YouTube :** [chaîne](https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw)
-- **Localisation :** France
+- **Basé en France**
 
 ### Côté pro
 

@@ -1,15 +1,7 @@
 ---
 title: ""
-description: "Yacine Bekka, independent data scientist in France. Evals for LLM systems with a judge and a human audit: the preprint, the code and the data."
+description: "Yacine Bekka, independent data scientist in France, currently focused on evals for LLM systems. Projects, preprint, code and data."
 ---
-
-<img class="hub-photo" src="profile.jpg" alt="Photo of Yacine Bekka" width="96" height="96">
-
-<p class="hub-text">I am an independent data scientist in France. I work on evals for LLM systems.</p>
-
-You changed the model, the prompt and the retriever, and your LLM judge says quality went up. Which change did it, and can you trust the judge on that? In December 2026 I released a framework for that question.
-
-<p class="link-row"><a href="https://zenodo.org/records/24869690">Preprint</a> (not peer reviewed) &middot; <a href="https://github.com/yacinebekka/deployment-side-evals">Code</a> &middot; <a href="https://github.com/yacinebekka/ppi-datasets">Data</a> &middot; <a href="https://www.linkedin.com/in/yacine-bekka/">LinkedIn</a> &middot; <a href="https://x.com/y_bekka">X</a> &middot; <a href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw">YouTube</a> &middot; <a href="https://github.com/yacinebekka">GitHub</a></p>
 
 ## Work {#work}
 
@@ -19,9 +11,7 @@ You changed the model, the prompt and the retriever, and your LLM judge says qua
 
 A framework to find which factor of a compound LLM system matters. An LLM judge scores every output, raters audit a random sample of tasks, and one Factor Table gives the effect of each factor and interaction, with intervals and tests. Built on Prediction-Powered Inference and factorial ANOVA.
 
-<p class="status">Preprint, not peer reviewed.</p>
-
-[Preprint](https://zenodo.org/records/24869690) · [Code](https://github.com/yacinebekka/deployment-side-evals) · [Data](https://github.com/yacinebekka/ppi-datasets)
+[Preprint](https://zenodo.org/records/24869690) (not peer reviewed) · [Code](https://github.com/yacinebekka/deployment-side-evals) · [Data](https://github.com/yacinebekka/ppi-datasets)
 
 </div>
 
@@ -45,7 +35,7 @@ CRR binomial tree pricing for European and American options, in your browser.
 
 </div>
 
-<!-- evals-texts -->
+<!-- writing -->
 
 [All projects](projects.html).
 

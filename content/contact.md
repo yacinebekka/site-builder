@@ -10,7 +10,7 @@ The best ways to reach me:
 - **X:** [@y_bekka](https://x.com/y_bekka)
 - **GitHub:** [@yacinebekka](https://github.com/yacinebekka)
 - **YouTube:** [channel](https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw)
-- **Location:** France
+- **Based in France**
 
 ### Work inquiries
 

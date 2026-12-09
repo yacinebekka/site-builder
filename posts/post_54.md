@@ -1,7 +1,7 @@
 ---
 title: "Slides - Data quality introduction"
 date: 2023-05-22
-categories: [Slides]
+categories: [Video]
 lang: fr
 source: https://www.youtube.com/watch?v=vrQiPzKHoXQ
 source_kind: youtube

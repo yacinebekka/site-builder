@@ -1,7 +1,7 @@
 ---
 title: "Meme business case quantitatif"
 date: 2023-06-16
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_mod%C3%A9liser-les-b%C3%A9n%C3%A9fices-est-un-excellent-activity-7075426797563039745-DvDm?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

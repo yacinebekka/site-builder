@@ -1,7 +1,7 @@
 ---
 title: "Data management buzzword"
 date: 2022-12-14
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datacatalog-datagoverance-activity-7008705261292896257-qcX-?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

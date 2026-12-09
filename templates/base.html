@@ -44,9 +44,9 @@
     <td class="masthead{% if active == 'home' %} hub{% endif %}" colspan="2">
 
 <pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; <a href="{{ home_href }}">yacine bekka</a></span>
+<span class="out">&gt; <a href="{{ home_href }}">yacine bekka</a>, {% if en %}independent data scientist, France{% else %}data scientist indépendant, France{% endif %}</span>
 <span class="prompt">$</span> cat /etc/motd
-<span class="out">&gt; {% if en %}evals for LLM systems, with a judge and a human audit{% else %}evals de systèmes LLM, avec un juge et un audit humain{% endif %}</span>
+<span class="out">&gt; {% if en %}data science, with a current focus on evals for LLM systems{% else %}data science, avec un focus actuel sur les evals de systèmes LLM{% endif %}</span>
 <span class="prompt">$</span> ls ~/
 <span class="out">&gt; <a href="{{ about_href }}">about/</a>   <a href="{{ blog_href }}">blog/</a>   <a href="{{ proj_href }}">portfolio/</a>   <a href="{{ contact_href }}">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>

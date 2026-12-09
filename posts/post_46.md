@@ -1,7 +1,7 @@
 ---
 title: "Prévalence, détection et faux positif"
 date: 2023-06-30
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_petite-%C3%A9nigme-pour-la-team-linkedin-un-logiciel-activity-7080424719635607552-UpMc?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

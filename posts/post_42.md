@@ -1,7 +1,7 @@
 ---
 title: "Standard de qualité des données"
 date: 2023-06-12
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-data-datamanagement-activity-7073962169251291136-6ML_?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

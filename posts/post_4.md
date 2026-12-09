@@ -1,7 +1,7 @@
 ---
 title: "Data quality management process"
 date: 2023-01-10
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_data-quality-management-activity-7018491937175306241-AtNb?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

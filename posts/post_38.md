@@ -1,7 +1,7 @@
 ---
 title: "3 méthodes pour calculer un indice de qualité des données"
 date: 2023-06-02
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datagovernance-data-activity-7070285435175858176-2WwW?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

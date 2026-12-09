@@ -1,7 +1,7 @@
 ---
 title: "Le pire ennemi du professionnel de la data"
 date: 2023-04-11
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-doublons-datacleansing-activity-7051463824742207488-wuAz?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

@@ -1,7 +1,7 @@
 ---
 title: "Contrôle de qualité de données déterministe vs probabiliste"
 date: 2023-05-05
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_contr%C3%B4le-de-qualit%C3%A9-de-donn%C3%A9es-d%C3%A9terministe-activity-7060138562465280000-QDzQ?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

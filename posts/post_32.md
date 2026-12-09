@@ -1,7 +1,7 @@
 ---
 title: "4 livres à lire sur la gestion de la qualité de données"
 date: 2023-05-19
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_4-ouvrages-%C3%A0-lire-absolument-si-tu-tint%C3%A9resse-activity-7065211992893972480-GEF4?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

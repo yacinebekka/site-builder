@@ -1,7 +1,7 @@
 ---
 title: "Contrôle de qualité et problèmes de qualité de données"
 date: 2023-04-12
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_data-dataquality-qualitaezdedonnaezes-activity-7051803633595609088-qrnR?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

@@ -1,7 +1,7 @@
 ---
 title: "How to explain the value of data to your colleagues"
 date: 2023-03-01
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_data-analytics-ai-activity-7036735231785132032-JzHv?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

@@ -1,7 +1,7 @@
 ---
 title: "Business drivers of data quality management"
 date: 2023-01-16
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_4-business-drivers-of-data-quality-activity-7020705759898292224--ObA?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

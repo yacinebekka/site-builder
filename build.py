@@ -159,16 +159,17 @@ def load_posts():
     return posts
 
 
-EVALS_SLOT = "<!-- evals-texts -->"
+EVALS_SLOT = "<!-- writing -->"
+TOP_SECTIONS = ("writing", "evals")      # "evals" kept as an alias
 
 
 def evals_block(posts, lang, rel):
-    """Markdown list of the long texts in the blog's Evals section, newest
+    """Markdown list of the long texts in the blog's Writing section, newest
     first, for the home page. Empty (so the heading is hidden) while none."""
-    texts = [p for p in posts if p["section"] == "evals" and not p["external"]]
+    texts = [p for p in posts if p["section"] in TOP_SECTIONS and not p["external"]]
     if not texts:
         return ""
-    head = "### Long texts on evals" if lang == "en" else "### Textes longs sur les evals"
+    head = "### Recent writing" if lang == "en" else "### Textes récents"
     items = [f"- [{p['title']}]({rel}blog/{p['slug']}.html) ({p['date_str']})" for p in texts]
     return head + "\n\n" + "\n".join(items) + "\n"
 
@@ -212,8 +213,8 @@ def build():
             render("post.html", f"blog/{post['slug']}.html", active="blog", post=post,
                    lang=post["lang"], description=desc, og_type="article")
 
-    evals    = [p for p in posts if p["section"] == "evals"]
-    archive  = [p for p in posts if p["section"] != "evals"]
+    writing  = [p for p in posts if p["section"] in TOP_SECTIONS]
+    archive  = [p for p in posts if p["section"] not in TOP_SECTIONS]
     by_slug  = {p["slug"]: p for p in posts}
     featured = [by_slug[s] for s in FEATURED if s in by_slug]
     cat_counts = {}
@@ -221,8 +222,8 @@ def build():
         for c in post["categories"]:
             cat_counts[c] = cat_counts.get(c, 0) + 1
     render("blog.html", "blog.html", active="blog", lang="en",
-           description="Blog of Yacine Bekka: long texts on evals for LLM systems, and an archive of posts on data quality from 2022 to 2024.",
-           evals=evals, featured=featured,
+           description="Blog of Yacine Bekka: writing on data science, currently on evals for LLM systems, and an archive of posts on data quality from 2022 to 2024.",
+           writing=writing, featured=featured,
            posts=archive, cat_counts=dict(sorted(cat_counts.items())), total=len(archive))
 
     # (src, out_rel, active, body_class, lang, pair)

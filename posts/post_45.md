@@ -1,7 +1,7 @@
 ---
 title: "Valorisation des données"
 date: 2023-06-28
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_dataroi-datavaluation-datastrategy-activity-7079692406396268544-vaMe?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

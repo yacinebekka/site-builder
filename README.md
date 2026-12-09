@@ -11,7 +11,7 @@ No Quarto, no Node, just Python + four pip packages.
 - Writes small forward pages at the old `/en/*.html` URLs.
 - Reads `content/tr_yahtzee.md` (the Yahtzee MCTS technical report).
 - Renders math with **KaTeX** (client-side, via CDN).
-- Auto-builds the blog: Evals section, featured posts, archive with a category filter.
+- Auto-builds the blog: Writing section, featured posts, archive with a category filter.
 - Writes everything to `_site/`, with posts at `blog/<name>.html`.
 
 ## Layout
@@ -59,20 +59,22 @@ Front matter fields: `lang: en|fr` (sets the page language and the FR/EN tag),
 `source:` and `source_kind: linkedin|youtube` (the source link at the foot of the post).
 Posts without `section` go to the archive. The featured list is `FEATURED` in `build.py`.
 
-## Publish a long text in the Evals section
+## Publish a long text in the Writing section
 
-Add `section: evals` to the front matter of a new file in `posts/`:
+Add `section: writing` to the front matter of a new file in `posts/`, with a topic
+in `categories` (for example `[Evals]`). `section: evals` also still works.
 
 ```markdown
 ---
 title: "My long text"
 date: 2026-12-15
-section: evals
+section: writing
+categories: [Evals]
 lang: en
 ---
 ```
 
-It goes on top of the blog's Evals section and in the home page work list, newest first.
+It goes on top of the blog's Writing section and in the home page list of recent writing, newest first.
 For an entry that only links out (no page built), give `external: URL` and an optional
 `note:` instead of a body, as `posts/evals_preprint.md` does.
 

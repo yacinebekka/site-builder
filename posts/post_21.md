@@ -1,7 +1,7 @@
 ---
 title: "Dimensions de la qualité de données"
 date: 2023-04-14
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-data-qualitaezdedonnaezes-activity-7052528403819683841-S04l?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

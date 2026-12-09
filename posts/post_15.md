@@ -1,7 +1,7 @@
 ---
 title: "Persuade your boss/team about the value of your projects"
 date: 2023-03-22
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_est-ce-que-tu-gal%C3%A8res-%C3%A0-convaincre-ton-boss-activity-7044260184516362241-CePx?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

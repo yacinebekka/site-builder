@@ -1,7 +1,7 @@
 ---
 title: "L'iceberg de la data quality"
 date: 2023-05-23
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datamanegement-datagovernance-activity-7066661564455505920-2Wds?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

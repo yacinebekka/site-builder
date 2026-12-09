@@ -1,7 +1,7 @@
 ---
 title: "Data VS Information"
 date: 2023-03-01
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_data-information-debate-activity-7037779968621260800-pVY7?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

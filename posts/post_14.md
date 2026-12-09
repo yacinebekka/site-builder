@@ -1,7 +1,7 @@
 ---
 title: "Data in PR vs Data in Reality"
 date: 2023-03-15
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_datamanagement-dataquality-digitaltransformation-activity-7041700222892167169-P0JI?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

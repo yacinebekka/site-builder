@@ -1,15 +1,7 @@
 ---
 title: ""
-description: "Yacine Bekka, data scientist indépendant en France. Evals de systèmes LLM avec un juge et un audit humain : le preprint, le code et les données."
+description: "Yacine Bekka, data scientist indépendant en France, avec un focus actuel sur les evals de systèmes LLM. Projets, preprint, code et données."
 ---
-
-<img class="hub-photo" src="../profile.jpg" alt="Photo de Yacine Bekka" width="96" height="96">
-
-<p class="hub-text">Je suis data scientist indépendant en France. Je travaille sur les evals de systèmes LLM.</p>
-
-Vous avez changé le modèle, le prompt et le retriever, et votre juge LLM dit que la qualité a augmenté. Quel changement l'explique, et peut-on croire le juge là-dessus ? En décembre 2026, j'ai publié un cadre pour y répondre.
-
-<p class="link-row"><a href="https://zenodo.org/records/24869690">Preprint</a> (non relu par les pairs) &middot; <a href="https://github.com/yacinebekka/deployment-side-evals">Code</a> &middot; <a href="https://github.com/yacinebekka/ppi-datasets">Données</a> &middot; <a href="https://www.linkedin.com/in/yacine-bekka/">LinkedIn</a> &middot; <a href="https://x.com/y_bekka">X</a> &middot; <a href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw">YouTube</a> &middot; <a href="https://github.com/yacinebekka">GitHub</a></p>
 
 ## Travaux {#work}
 
@@ -19,9 +11,7 @@ Vous avez changé le modèle, le prompt et le retriever, et votre juge LLM dit q
 
 Un cadre pour trouver quel facteur d'un système LLM composé compte. Un juge LLM note chaque sortie, des annotateurs auditent un échantillon aléatoire de tâches, et une Factor Table donne l'effet de chaque facteur et interaction, avec intervalles et tests. Fondé sur la Prediction-Powered Inference et l'ANOVA factorielle.
 
-<p class="status">Preprint, non relu par les pairs.</p>
-
-[Preprint](https://zenodo.org/records/24869690) · [Code](https://github.com/yacinebekka/deployment-side-evals) · [Données](https://github.com/yacinebekka/ppi-datasets)
+[Preprint](https://zenodo.org/records/24869690) (non relu par les pairs) · [Code](https://github.com/yacinebekka/deployment-side-evals) · [Données](https://github.com/yacinebekka/ppi-datasets)
 
 </div>
 
@@ -45,7 +35,7 @@ Pricing CRR par arbre binomial pour options européennes et américaines, dans v
 
 </div>
 
-<!-- evals-texts -->
+<!-- writing -->
 
 [Tous les projets](projects.html).
 

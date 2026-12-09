@@ -1,7 +1,7 @@
 ---
 title: "Data management jargon"
 date: 2023-03-08
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-data-learning-activity-7039189646546718721-UK-H?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

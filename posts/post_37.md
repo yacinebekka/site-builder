@@ -1,7 +1,7 @@
 ---
 title: "Six sigma et qualité de données, l'erreur classique"
 date: 2023-05-31
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-data-datagovernance-activity-7069560641505619968-MXos?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

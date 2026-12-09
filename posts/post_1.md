@@ -1,7 +1,7 @@
 ---
 title: "Data quality rules"
 date: 2022-12-20
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_data-dataquality-datamanagement-activity-7010884645273673728-YOrQ?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

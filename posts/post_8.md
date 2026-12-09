@@ -1,7 +1,7 @@
 ---
 title: "5 practical tips for better quality management"
 date: 2023-01-31
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datastrategy-datamanagement-activity-7026086062946963456-FgQ3?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

@@ -1,7 +1,7 @@
 ---
 title: "Dealing with duplicates"
 date: 2023-01-19
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-duplicate-activity-7021904253229137921-NYTk?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

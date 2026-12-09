@@ -1,7 +1,7 @@
 ---
 title: "Dialogue fictif entre un CDO et un CEO..."
 date: 2023-06-05
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_au-fait-est-ce-que-tu-as-suffisamment-activity-7071372578048618496-iZM8?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

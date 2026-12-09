@@ -8,22 +8,24 @@
 {%- endmacro %}
 {% block content %}
 <h1>Blog</h1>
-<p class="muted">Long texts on evals, and an archive of short posts on data quality.</p>
+<p class="muted">Writing on data science, and an archive of short posts on data quality.</p>
 
-<h2 id="evals">Evals</h2>
+{% if writing %}
+<h2 id="writing">Writing</h2>
 <ul class="listing">
-  {% for post in evals %}
+  {% for post in writing %}
   <li>
     {% if post.external %}
     <a class="listing-title" href="{{ post.external }}" hreflang="{{ post.lang }}">{{ post.title }}</a>
-    <span class="listing-meta">{{ post.lang | upper }}{% if post.note %} &middot; {{ post.note | safe }}{% endif %}</span>
+    <span class="listing-meta">{{ post.lang | upper }}{% for c in post.categories %} &middot; {{ c }}{% endfor %}{% if post.note %} &middot; {{ post.note | safe }}{% endif %}</span>
     {% else %}
     <a class="listing-title" href="{{ rel }}blog/{{ post.slug }}.html" hreflang="{{ post.lang }}">{{ post.title }}</a>
-    <span class="listing-meta">{{ post.lang | upper }} &middot; {{ post.reading_time }} min &middot; {{ post.date_str }}</span>
+    <span class="listing-meta">{{ post.lang | upper }} &middot; {{ post.reading_time }} min &middot; {{ post.date_str }}{% for c in post.categories %} &middot; {{ c }}{% endfor %}</span>
     {% endif %}
   </li>
   {% endfor %}
 </ul>
+{% endif %}
 
 <h2 id="archive">Archive 2022 to 2024: data quality</h2>
 

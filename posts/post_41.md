@@ -1,7 +1,7 @@
 ---
 title: "Valeur financière d'une donnée"
 date: 2023-06-08
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_datavaluation-infonomics-data-activity-7072459755050422273-5P-Q?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

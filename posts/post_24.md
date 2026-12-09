@@ -1,7 +1,7 @@
 ---
 title: "Stratégie data : Objectifs vs Moyens"
 date: 2023-04-25
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_data-strategy-activity-7056514688972390400-v0D2?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

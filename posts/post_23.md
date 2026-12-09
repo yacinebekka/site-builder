@@ -1,7 +1,7 @@
 ---
 title: "C'est quoi la data gouvernance ?"
 date: 2023-04-20
-categories: [Post]
+categories: [LinkedIn post]
 lang: fr
 source: https://www.linkedin.com/posts/yacine-bekka_datagovernance-data-activity-7054702754232979456-5ngU?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

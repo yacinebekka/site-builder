@@ -1,7 +1,7 @@
 ---
 title: "Data reliability"
 date: 2023-02-08
-categories: [Post]
+categories: [LinkedIn post]
 lang: en
 source: https://www.linkedin.com/posts/yacine-bekka_data-dataquality-digital-activity-7028995022901411840-COHT?utm_source=share&utm_medium=member_desktop
 source_kind: linkedin

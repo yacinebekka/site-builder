@@ -1,11 +1,11 @@
 ---
-description: "About Yacine Bekka: from an apprenticeship in sales at 16 to data management, freelance work, degrees in mathematics and data science, and evals for LLM systems."
+description: "About Yacine Bekka: from an apprenticeship in sales at 16 to data management, freelance work, degrees in mathematics and data science, and a current focus on evals for LLM systems."
 title: "About"
 ---
 
 <img class="hub-photo" src="profile.jpg" alt="Photo of Yacine Bekka" width="96" height="96">
 
-My current work is deployment-side evals of LLM systems, with a judge and a human audit. The [preprint](https://zenodo.org/records/24869690) (not peer reviewed) describes the framework.
+I am a data scientist. My current focus is deployment-side evals of LLM systems, with a judge and a human audit. The [preprint](https://zenodo.org/records/24869690) (not peer reviewed) describes the framework.
 
 ## My path
 
@@ -16,7 +16,7 @@ My current work is deployment-side evals of LLM systems, with a judge and a huma
 - From there I move to Bio-Rad Laboratories, then to Alstom as a data manager (more technical architecture than managing people).
 - After about 2 years at Alstom, I go freelance and work with a range of clients (Groupe SeLoger, Technip Energies, and others).
 
-At some point I want to understand the technical side more deeply, not just the tools but the math underneath. So I decide to go back to school, and quickly realize the French education system isn't really built for adults retraining mid-career. I set my sights across the Atlantic instead, where I can rebuild the whole thing from the ground up through distance learning: a bachelor's in math, then a master's in data science. I completed both in March 2026. Since then I have been working on evals for LLM systems, and this work led to the framework in the preprint.
+At some point I want to understand the technical side more deeply, not just the tools but the math underneath. So I decide to go back to school, and quickly realize the French education system isn't really built for adults retraining mid-career. I set my sights across the Atlantic instead, where I can rebuild the whole thing from the ground up through distance learning: a bachelor's in math, then a master's in data science. I completed both in March 2026. Since then I have worked as a data scientist with a current focus on evals for LLM systems, which led to the framework in the preprint.
 
 ## Education
 
