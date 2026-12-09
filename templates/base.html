@@ -35,11 +35,11 @@
 <tbody>
 
 {%- set en = (lang == 'en') -%}
-{%- set home_href = rel ~ ('en/index.html' if en else 'index.html') -%}
-{%- set about_href = rel ~ ('en/about.html' if en else 'about.html') -%}
+{%- set home_href = rel ~ ('index.html' if en else 'fr/index.html') -%}
+{%- set about_href = rel ~ ('about.html' if en else 'fr/about.html') -%}
 {%- set blog_href = rel ~ 'blog.html' -%}
-{%- set proj_href = rel ~ ('en/projects.html' if en else 'projects.html') -%}
-{%- set contact_href = rel ~ ('en/contact.html' if en else 'contact.html') %}
+{%- set proj_href = rel ~ ('projects.html' if en else 'fr/projects.html') -%}
+{%- set contact_href = rel ~ ('contact.html' if en else 'fr/contact.html') %}
   <tr>
     <td class="masthead{% if active == 'home' %} hub{% endif %}" colspan="2">
 {%- if active == 'home' %}
@@ -74,9 +74,9 @@
       <p class="navhd">{% if lang == 'en' %}Navigation{% else %}Navigation{% endif %}</p>
       <ul>
         {% if lang == 'en' %}
-          {% set navitems = [('home','Home','en/index.html'),('about','About','en/about.html'),('blog','Blog','blog.html'),('projects','Portfolio','en/projects.html'),('contact','Contact','en/contact.html')] %}
+          {% set navitems = [('home','Home','index.html'),('about','About','about.html'),('blog','Blog','blog.html'),('projects','Portfolio','projects.html'),('contact','Contact','contact.html')] %}
         {% else %}
-          {% set navitems = [('home','Accueil','index.html'),('about','À propos','about.html'),('blog','Blog','blog.html'),('projects','Portfolio','projects.html'),('contact','Contact','contact.html')] %}
+          {% set navitems = [('home','Accueil','fr/index.html'),('about','À propos','fr/about.html'),('blog','Blog','blog.html'),('projects','Portfolio','fr/projects.html'),('contact','Contact','fr/contact.html')] %}
         {% endif %}
         {% for key,label,href in navitems %}
           {% if active == key %}<li class="here"><span>{{ label }}</span></li>

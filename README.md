@@ -7,7 +7,8 @@ No Quarto, no Node, just Python + four pip packages.
 ## What it does
 
 - Reads `posts/*.md` (YAML front matter + markdown body, math in `$...$` / `$$...$$`).
-- Reads `content/{index,about,projects,contact}.md` + `content/en/...` (FR + EN pages).
+- Reads `content/{index,about,projects,contact}.md` (English, at the site root) + `content/fr/...` (French, under `/fr/`).
+- Writes small forward pages at the old `/en/*.html` URLs.
 - Reads `content/tr_yahtzee.md` (the Yahtzee MCTS technical report).
 - Renders math with **KaTeX** (client-side, via CDN).
 - Auto-builds the blog: Evals section, featured posts, archive with a category filter.
@@ -21,8 +22,8 @@ publish.sh            build + sync output into the yacinebekka.github.io repo
 requirements.txt
 templates/            Jinja2 templates (base.html, page.html, post.html, blog.html)
 static/               retro.css, profile.jpg, post images, TR figures, option-pricer/
-content/              index.md, projects.md, contact.md, tr_yahtzee.md
-content/en/           english translations of the three main pages
+content/              index.md, about.md, projects.md, contact.md (English), tr_yahtzee.md
+content/fr/           French versions of the four main pages
 posts/                post_0.md … post_58.md  (50 migrated blog posts)
 _site/                BUILD OUTPUT (git-ignored)
 ```

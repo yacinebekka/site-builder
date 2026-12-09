@@ -228,15 +228,15 @@ def build():
     # (src, out_rel, active, body_class, lang, pair)
     # pair = out_rel of the same page in the other language; None = no toggle.
     pages = [
-        ("index.md",        "index.html",                 "home",     None, "fr", "en/index.html"),
-        ("about.md",        "about.html",                 "about",    None, "fr", "en/about.html"),
-        ("projects.md",     "projects.html",              "projects", None, "fr", "en/projects.html"),
-        ("contact.md",      "contact.html",               "contact",  None, "fr", "en/contact.html"),
+        ("index.md",        "index.html",                 "home",     None, "en", "fr/index.html"),
+        ("about.md",        "about.html",                 "about",    None, "en", "fr/about.html"),
+        ("projects.md",     "projects.html",              "projects", None, "en", "fr/projects.html"),
+        ("contact.md",      "contact.html",               "contact",  None, "en", "fr/contact.html"),
         ("tr_yahtzee.md",   "TR - Yahtzee MCTS.html",     "projects", "tr", "en", None),
-        ("en/index.md",     "en/index.html",              "home",     None, "en", "index.html"),
-        ("en/about.md",     "en/about.html",              "about",    None, "en", "about.html"),
-        ("en/projects.md",  "en/projects.html",           "projects", None, "en", "projects.html"),
-        ("en/contact.md",   "en/contact.html",            "contact",  None, "en", "contact.html"),
+        ("fr/index.md",     "fr/index.html",              "home",     None, "fr", "index.html"),
+        ("fr/about.md",     "fr/about.html",              "about",    None, "fr", "about.html"),
+        ("fr/projects.md",  "fr/projects.html",           "projects", None, "fr", "projects.html"),
+        ("fr/contact.md",   "fr/contact.html",            "contact",  None, "fr", "contact.html"),
     ]
     for src, out_rel, active, body_class, lang, pair in pages:
         f = CONTENT_DIR / src
@@ -250,6 +250,12 @@ def build():
                content=md_to_html(body))
 
     n_pages = sum(1 for p in posts if not p["external"])
+    # Old English URLs (before English became the default) forward to the root.
+    # GitHub Pages has no server redirects: meta refresh + canonical + a plain link.
+    for old, target in [("en/index.html", "index.html"), ("en/projects.html", "projects.html"),
+                        ("en/contact.html", "contact.html")]:
+        render("forward.html", old, lang="en", target=target, canonical_target=page_url(target))
+
     print(f"Built {n_pages} post pages + {len(pages)} pages -> {OUT}/")
 
 

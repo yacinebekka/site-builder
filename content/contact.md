@@ -1,17 +1,17 @@
 ---
 title: "Contact"
-description: "Comment joindre Yacine Bekka, data scientist indépendant en France : e-mail, LinkedIn, X, GitHub, YouTube."
+description: "How to reach Yacine Bekka, independent data scientist in France: e-mail, LinkedIn, X, GitHub, YouTube."
 ---
 
-La meilleure façon de me joindre :
+The best ways to reach me:
 
-- **E-mail :** [contact@bekkaconsulting.com](mailto:contact@bekkaconsulting.com)
-- **LinkedIn :** [/in/yacine-bekka](https://www.linkedin.com/in/yacine-bekka/)
-- **X :** [@y_bekka](https://x.com/y_bekka)
-- **GitHub :** [@yacinebekka](https://github.com/yacinebekka)
-- **YouTube :** [chaîne](https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw)
-- **Localisation :** France
+- **E-mail:** [contact@bekkaconsulting.com](mailto:contact@bekkaconsulting.com)
+- **LinkedIn:** [/in/yacine-bekka](https://www.linkedin.com/in/yacine-bekka/)
+- **X:** [@y_bekka](https://x.com/y_bekka)
+- **GitHub:** [@yacinebekka](https://github.com/yacinebekka)
+- **YouTube:** [channel](https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw)
+- **Location:** France
 
-### Côté pro
+### Work inquiries
 
-Pour les sujets pro, le plus simple reste LinkedIn ou l'e-mail. Je réponds généralement sous quelques jours.
+For work-related topics, LinkedIn or e-mail is the easiest. I usually reply within a few days.
