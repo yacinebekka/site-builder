@@ -1,12 +1,10 @@
 ---
 title: "Dealing with duplicates"
 date: 2023-01-19
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-duplicate-activity-7021904253229137921-NYTk?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-duplicate-activity-7021904253229137921-NYTk?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 We have all encountered duplicate hashtag#data in the course of our careers, let's see how we can deal with it ⬇️

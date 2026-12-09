@@ -171,3 +171,8 @@ body.tr td.main{overflow:hidden; word-wrap:break-word; overflow-wrap:break-word}
   pre.ascii{font-size:11px}
   body{font-size:15.5px}
 }
+
+/* post foot: link to the original post */
+.post-source{font-family:"Courier New",monospace; font-size:13px; color:#6a6354; margin-top:1.6rem;
+  border-top:1px dotted #b7ad94; padding-top:8px}
+.listing-meta a{color:#1a3fae}

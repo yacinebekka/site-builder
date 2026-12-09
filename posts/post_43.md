@@ -1,12 +1,10 @@
 ---
 title: "Meme business case quantitatif"
 date: 2023-06-16
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_mod%C3%A9liser-les-b%C3%A9n%C3%A9fices-est-un-excellent-activity-7075426797563039745-DvDm?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_mod%C3%A9liser-les-b%C3%A9n%C3%A9fices-est-un-excellent-activity-7075426797563039745-DvDm?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Modéliser les bénéfices est un EXCELLENT moyen de créer de l'intérêt pour ton projet DATA.

@@ -1,12 +1,10 @@
 ---
 title: "Stratégie data : Objectifs vs Moyens"
 date: 2023-04-25
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-strategy-activity-7056514688972390400-v0D2?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_data-strategy-activity-7056514688972390400-v0D2?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Tu sais c’est quoi le point COMMUN de la plupart des MAUVAISES stratégie data ?

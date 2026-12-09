@@ -1,12 +1,10 @@
 ---
 title: "Data-as-an-asset"
 date: 2023-07-04
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-dataasset-datastrategy-activity-7081930263563264002-xtP3?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_data-dataasset-datastrategy-activity-7081930263563264002-xtP3?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 https://www.linkedin.com/posts/yacine-bekka_data-dataasset-datastrategy-activity-7081930263563264002-xtP3?utm_source=share&utm_medium=member_desktop

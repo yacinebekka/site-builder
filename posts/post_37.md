@@ -1,14 +1,11 @@
 ---
 title: "Six sigma et qualité de données, l'erreur classique"
 date: 2023-05-31
-categories: [Repost Linkedin]
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-data-datagovernance-activity-7069560641505619968-MXos?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-data-datagovernance-activity-7069560641505619968-MXos?utm_source=share&utm_medium=member_desktop
-
-
----
-
 
 L'ERREUR à ne PAS FAIRE si tu veux appliquer la méthode Six Sigma à la DATA QUALITY
 

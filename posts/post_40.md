@@ -1,12 +1,10 @@
 ---
 title: "Trust but verify"
 date: 2023-06-06
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-datamanagement-trustbutverify-activity-7071734965184393216-1Lmg?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datamanagement-trustbutverify-activity-7071734965184393216-1Lmg?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 La plupart des organisations sur-estiment le niveau de qualité de de leur données

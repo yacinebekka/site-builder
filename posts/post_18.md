@@ -1,14 +1,11 @@
 ---
 title: "La data gouvernance comme les antibiotiques, c'est pas automatique !"
 date: 2023-04-10
-categories: [Repost Linkedin]
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_datagovernance-data-digital-activity-7051111845520109568-MlCZ?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_datagovernance-data-digital-activity-7051111845520109568-MlCZ?utm_source=share&utm_medium=member_desktop
-
-
----
-
 
 La gouvernance des données, c'est comme les antibiotiques... ce n'est pas automatique !
 

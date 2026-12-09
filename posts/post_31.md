@@ -1,12 +1,10 @@
 ---
 title: "L'importance de s'attaquer au causes racines de la non-qualité"
 date: 2023-05-10
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-data-datamanagement-activity-7061950506369179648-g9dM?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-data-datamanagement-activity-7061950506369179648-g9dM?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Est-ce que tu connais le point commun entre un MARIN et un DATA QUALITY MANAGER ?

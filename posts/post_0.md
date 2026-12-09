@@ -1,12 +1,10 @@
 ---
 title: "Data management buzzword"
 date: 2022-12-14
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-datacatalog-datagoverance-activity-7008705261292896257-qcX-?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datacatalog-datagoverance-activity-7008705261292896257-qcX-?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 We all have heard about hashtag#dataquality, hashtag#datacatalog or hashtag#datagoverance. Are they hashtag#buzzwords for you ? Or do you know clearly what they mean in your specific company context ?

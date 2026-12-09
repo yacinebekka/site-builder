@@ -1,12 +1,10 @@
 ---
 title: "Valeur financière d'une données"
 date: 2023-06-08
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_datavaluation-infonomics-data-activity-7072459755050422273-5P-Q?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_datavaluation-infonomics-data-activity-7072459755050422273-5P-Q?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 C'est POSSIBLE de calculer la VALEUR FINANCIÈRE d'une donnée ? 💰 🤔

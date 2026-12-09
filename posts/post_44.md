@@ -1,12 +1,10 @@
 ---
 title: "Model-as-a-service"
 date: 2023-06-27
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataasset-datamanagement-datastrategy-activity-7079337576704159744-KK3n?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_dataasset-datamanagement-datastrategy-activity-7079337576704159744-KK3n?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 OpenAI, un des meilleurs business modèle au monde ?

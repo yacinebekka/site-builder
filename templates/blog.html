@@ -1,9 +1,38 @@
 {% extends "base.html" %}
 {% block title %}Blog &middot; {{ site.title }}{% endblock %}
+{% macro item(post) -%}
+  <li data-cats="{{ post.categories | join('|') }}">
+    <a class="listing-title" href="{{ rel }}blog/{{ post.slug }}.html" hreflang="{{ post.lang }}">{{ post.title }}</a>
+    <span class="listing-meta">{{ post.lang | upper }} &middot; {{ post.reading_time }} min &middot; {{ post.date_str }}{% for c in post.categories %} &middot; {{ c }}{% endfor %}</span>
+  </li>
+{%- endmacro %}
 {% block content %}
-<h2>Blog</h2>
-<p class="muted">Notes, projets et r&eacute;flexions au fil de l'eau.</p>
+<h1>Blog</h1>
+<p class="muted">Long texts on evals, and an archive of short posts on data quality.</p>
 
+<h2 id="evals">Evals</h2>
+<ul class="listing">
+  {% for post in evals %}
+  <li>
+    {% if post.external %}
+    <a class="listing-title" href="{{ post.external }}" hreflang="{{ post.lang }}">{{ post.title }}</a>
+    <span class="listing-meta">{{ post.lang | upper }}{% if post.note %} &middot; {{ post.note | safe }}{% endif %}</span>
+    {% else %}
+    <a class="listing-title" href="{{ rel }}blog/{{ post.slug }}.html" hreflang="{{ post.lang }}">{{ post.title }}</a>
+    <span class="listing-meta">{{ post.lang | upper }} &middot; {{ post.reading_time }} min &middot; {{ post.date_str }}</span>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ul>
+
+<h2 id="archive">Archive 2022 to 2024: data quality</h2>
+
+<h3>Featured</h3>
+<ul class="listing">
+  {% for post in featured %}{{ item(post) }}{% endfor %}
+</ul>
+
+<h3>All posts</h3>
 <div class="filters">
   <button class="cat active" data-filter="all">All ({{ total }})</button>
   {% for c, n in cat_counts.items() %}
@@ -11,23 +40,17 @@
   {% endfor %}
 </div>
 
-<ul class="listing">
-  {% for post in posts %}
-  <li data-cats="{{ post.categories | join('|') }}">
-    <a class="listing-title" href="{{ rel }}blog/{{ post.slug }}.html">{{ post.title }}</a>
-    <span class="listing-meta">{{ post.reading_time }} min &middot; {{ post.date_str }}</span>
-  </li>
-  {% endfor %}
+<ul class="listing" id="all-posts">
+  {% for post in posts %}{{ item(post) }}{% endfor %}
 </ul>
 {% endblock %}
 
 {% block body_end %}
 <script>
-/* the only JavaScript on the site: a graceful category filter.
-   With JS off, every post simply stays visible. */
+/* the blog category filter. With JS off, every post simply stays visible. */
 (function () {
   var btns  = document.querySelectorAll(".filters .cat");
-  var items = document.querySelectorAll(".listing li");
+  var items = document.querySelectorAll("#all-posts li");
   btns.forEach(function (b) {
     b.addEventListener("click", function () {
       btns.forEach(function (x) { x.classList.remove("active"); });

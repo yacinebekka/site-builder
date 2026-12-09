@@ -1,12 +1,10 @@
 ---
 title: "3 définitions pour mieux gérer ses données d'entreprises"
 date: 2023-05-24
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-datagovernance-activity-7067023930263248896-Q3tB?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-datagovernance-activity-7067023930263248896-Q3tB?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 3 définitions SIMPLES pour POSER LES BASES quand tu parle DATA

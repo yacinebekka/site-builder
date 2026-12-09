@@ -2,6 +2,7 @@
 title: "Etude de cas : Gestion de la qualité de données chez le Groupe SeLoger"
 date: 2022-03-31
 categories: [Case study]
+lang: fr
 ---
 
 ## Introduction 

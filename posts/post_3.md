@@ -1,12 +1,10 @@
 ---
 title: "Data quality dimensions"
 date: 2024-08-28
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-dama-data-activity-7016309770659766273-1AiP?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-dama-data-activity-7016309770659766273-1AiP?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 I have stopped using hashtag#dataquality dimensions and you should too ! Here’s why… ⬇ 

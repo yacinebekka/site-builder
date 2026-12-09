@@ -1,12 +1,10 @@
 ---
 title: "L'importance de la clarté dans les projets data"
 date: 2023-05-03
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-gestiondeprojet-datamanagement-activity-7059413811090345984-P3PD?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_data-gestiondeprojet-datamanagement-activity-7059413811090345984-P3PD?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Plusieurs MOIS et des dizaines de K€ dépensé pour RIEN ! 😱

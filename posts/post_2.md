@@ -1,12 +1,10 @@
 ---
 title: "Data quality target level"
 date: 2024-08-28
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-businessrules-data-activity-7013428267151970304-iMC-?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-businessrules-data-activity-7013428267151970304-iMC-?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 🗣 : "How do you define data quality target levels ?"

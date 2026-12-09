@@ -1,12 +1,10 @@
 ---
 title: "Contrôle de qualité et problèmes de qualités de données"
 date: 2023-04-12
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-dataquality-qualitaezdedonnaezes-activity-7051803633595609088-qrnR?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_data-dataquality-qualitaezdedonnaezes-activity-7051803633595609088-qrnR?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Si ton process de DATA QUALITY est centré principalement sur les CONTRÔLES DE QUALITE, tu as TOUT FAUX !

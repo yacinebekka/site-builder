@@ -1,12 +1,10 @@
 ---
 title: "Problème de qualité de données et désastre opérationel à la NASA"
 date: 2023-04-03
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_saviez-vous-que-la-nasa-%C3%A0-perdu-125m-%C3%A0-cause-activity-7048649012710633473-UQ7G?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_saviez-vous-que-la-nasa-%C3%A0-perdu-125m-%C3%A0-cause-activity-7048649012710633473-UQ7G?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Saviez-vous que la NASA à PERDU $125M à cause d’une MAUVAISE DATA QUALITY ?

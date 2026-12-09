@@ -34,6 +34,8 @@ SITE = {
     "data":     "https://github.com/yacinebekka/ppi-datasets",
     "year":     datetime.date.today().year,
 }
+# Posts shown under "Featured" on the blog, in this order (post file names).
+FEATURED = ["post_46", "post_7", "post_40", "post_57", "post_30"]
 # ------------------------------------------------------------------------
 
 MD_EXTENSIONS = ["pymdownx.arithmatex", "extra", "sane_lists", "smarty"]
@@ -143,6 +145,11 @@ def load_posts():
             "date_str":     d.strftime("%b %d, %Y"),
             "categories":   cats,
             "section":      meta.get("section", "archive"),
+            "lang":         meta.get("lang", "fr"),
+            "source":       meta.get("source"),
+            "source_kind":  meta.get("source_kind"),
+            "external":     meta.get("external"),      # link-only entry, no page built
+            "note":         md_to_html(meta.get("note", "")).removeprefix("<p>").removesuffix("</p>"),
             "reading_time": reading_time(body),
             "html":         md_to_html(body),
         })
@@ -156,7 +163,7 @@ EVALS_SLOT = "<!-- evals-texts -->"
 def evals_block(posts, lang, rel):
     """Markdown list of the long texts in the blog's Evals section, newest
     first, for the home page. Empty (so the heading is hidden) while none."""
-    texts = [p for p in posts if p["section"] == "evals"]
+    texts = [p for p in posts if p["section"] == "evals" and not p["external"]]
     if not texts:
         return ""
     head = "### Long texts on evals" if lang == "en" else "### Textes longs sur les evals"
@@ -181,14 +188,19 @@ def build():
 
     posts = load_posts()
     for post in posts:
-        render("post.html", f"blog/{post['slug']}.html", active="blog", post=post, lang="fr")
+        if not post["external"]:
+            render("post.html", f"blog/{post['slug']}.html", active="blog", post=post, lang=post["lang"])
 
+    evals    = [p for p in posts if p["section"] == "evals"]
+    archive  = [p for p in posts if p["section"] != "evals"]
+    by_slug  = {p["slug"]: p for p in posts}
+    featured = [by_slug[s] for s in FEATURED if s in by_slug]
     cat_counts = {}
-    for post in posts:
+    for post in archive:
         for c in post["categories"]:
             cat_counts[c] = cat_counts.get(c, 0) + 1
-    render("blog.html", "blog.html", active="blog", lang="fr", posts=posts,
-           cat_counts=dict(sorted(cat_counts.items())), total=len(posts))
+    render("blog.html", "blog.html", active="blog", lang="en", evals=evals, featured=featured,
+           posts=archive, cat_counts=dict(sorted(cat_counts.items())), total=len(archive))
 
     # (src, out_rel, active, body_class, lang, lang_swap_href)
     # lang_swap_href = relative path FROM the current page TO its translation;
@@ -215,7 +227,8 @@ def build():
                page_title=meta.get("title", ""), subtitle=meta.get("subtitle", ""),
                content=md_to_html(body))
 
-    print(f"Built {len(posts)} posts + {len(pages)} pages -> {OUT}/")
+    n_pages = sum(1 for p in posts if not p["external"])
+    print(f"Built {n_pages} post pages + {len(pages)} pages -> {OUT}/")
 
 
 if __name__ == "__main__":

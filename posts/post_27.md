@@ -1,12 +1,10 @@
 ---
 title: "Créer de l'intérêt pour un projet data"
 date: 2023-04-28
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_la-technique-secr%C3%A8te-pour-cr%C3%A9er-de-lint%C3%A9r%C3%AAt-activity-7057601855534587904-T8Ga?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_la-technique-secr%C3%A8te-pour-cr%C3%A9er-de-lint%C3%A9r%C3%AAt-activity-7057601855534587904-T8Ga?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 La technique secrète pour créer de l’intérêt pour ton projet data 😱 !

@@ -1,12 +1,10 @@
 ---
 title: "What NOT to do for improving data quality"
 date: 2023-02-22
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-datamanagement-digital-activity-7034069227783249920-JuHr?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datamanagement-digital-activity-7034069227783249920-JuHr?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Hey, it is well-known that data quality is not a big deal, right… ? 

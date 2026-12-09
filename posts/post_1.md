@@ -1,12 +1,10 @@
 ---
 title: "Data quality rules"
 date: 2022-12-20
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-dataquality-datamanagement-activity-7010884645273673728-YOrQ?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_data-dataquality-datamanagement-activity-7010884645273673728-YOrQ?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Do you struggle with data quality rules ? Let me share with you how i deal with definition of data quality rules :

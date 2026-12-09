@@ -1,12 +1,10 @@
 ---
 title: "Data VS Information"
 date: 2023-03-01
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_data-information-debate-activity-7037779968621260800-pVY7?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_data-information-debate-activity-7037779968621260800-pVY7?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Most data pros agree on the fact that data is not the same as information.

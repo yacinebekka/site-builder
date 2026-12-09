@@ -1,12 +1,10 @@
 ---
 title: "4 frameworks de gestion de la qualité de données à connaitre !"
 date: 2023-05-25
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_4-framework-de-data-quality-dont-tu-peux-activity-7067386330778882048-p3oD?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: fr
+source: https://www.linkedin.com/posts/yacine-bekka_4-framework-de-data-quality-dont-tu-peux-activity-7067386330778882048-p3oD?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 4 framework de DATA QUALITY dont tu peux t'inspirer pour créer le TIEN !

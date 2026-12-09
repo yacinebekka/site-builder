@@ -1,12 +1,10 @@
 ---
 title: "Rules-based DQ control vs ML/AI based DQ control"
 date: 2023-01-24
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-ai-chatgpt-activity-7023560922568777728-2HoB?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-ai-chatgpt-activity-7023560922568777728-2HoB?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Are you thinking about using AI for monitoring your hashtag#dataquality ? Let me share with you why it might not be the best approach

@@ -1,12 +1,10 @@
 ---
 title: "Data management jargon"
 date: 2023-03-08
-categories: [Repost Linkedin]
----
-
-Repost Linkedin : https://www.linkedin.com/posts/yacine-bekka_dataquality-data-learning-activity-7039189646546718721-UK-H?utm_source=share&utm_medium=member_desktop
-
-
+categories: [Post]
+lang: en
+source: https://www.linkedin.com/posts/yacine-bekka_dataquality-data-learning-activity-7039189646546718721-UK-H?utm_source=share&utm_medium=member_desktop
+source_kind: linkedin
 ---
 
 Do you ever feel like you’re struggling to explain the data jargon to your coworkers? 🤯
