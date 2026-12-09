@@ -8,10 +8,10 @@ description: "Yacine Bekka, independent data scientist in France, currently focu
 <div class="hub-right">
 <p class="hub-label">&gt; find me on</p>
 <div class="badges">
-<a class="badge li" href="https://www.linkedin.com/in/yacine-bekka/"><b>LinkedIn</b><small>posts</small></a>
-<a class="badge x" href="https://x.com/y_bekka"><b>X</b><small>@y_bekka</small></a>
-<a class="badge yt" href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw"><b>YouTube</b><small>talks, slides</small></a>
-<a class="badge gh" href="https://github.com/yacinebekka"><b>GitHub</b><small>all the code</small></a>
+<a class="badge li" href="https://www.linkedin.com/in/yacine-bekka/"><b>LinkedIn</b></a>
+<a class="badge x" href="https://x.com/y_bekka"><b>X</b></a>
+<a class="badge yt" href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw"><b>YouTube</b></a>
+<a class="badge gh" href="https://github.com/yacinebekka"><b>GitHub</b></a>
 </div>
 </div>
 </div>
@@ -23,7 +23,7 @@ description: "Yacine Bekka, independent data scientist in France, currently focu
 <span class="tag">Current focus &middot; preprint</span>
 <h3>Which factor of an LLM system matters?</h3>
 <p>You changed the model, the prompt and the retriever, and your LLM judge says quality went up. Which change did it, and can you trust the judge? Deployment-side evals answer with a judge, a human audit of random tasks, and one Factor Table of effects. Built on Prediction-Powered Inference and factorial ANOVA.</p>
-<a class="btn go" href="https://zenodo.org/records/24869690">Read the preprint</a><a class="btn" href="https://github.com/yacinebekka/deployment-side-evals">Code</a><a class="btn" href="https://github.com/yacinebekka/ppi-datasets">Data</a> <span class="note">not peer reviewed</span>
+<a class="btn go" href="https://zenodo.org/records/24869690">Read the preprint</a><a class="btn" href="https://github.com/yacinebekka/deployment-side-evals">Code</a><a class="btn" href="https://github.com/yacinebekka/ppi-datasets">Data</a>
 </div>
 <div class="card">
 <span class="tag">Play it &middot; read it</span>

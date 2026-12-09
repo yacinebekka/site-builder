@@ -5,7 +5,7 @@ title: "À propos"
 
 <img class="hub-photo" src="../profile.jpg" alt="Photo de Yacine Bekka" width="96" height="96">
 
-Je suis data scientist. Mon focus actuel : les deployment-side evals de systèmes LLM, avec un juge et un audit humain. Le [preprint](https://zenodo.org/records/24869690) (non relu par les pairs) décrit le cadre.
+Je suis data scientist. Mon focus actuel : les deployment-side evals de systèmes LLM, avec un juge et un audit humain. Le [preprint](https://zenodo.org/records/24869690) décrit le cadre.
 
 ## Mon parcours
 

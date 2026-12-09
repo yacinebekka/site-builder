@@ -5,7 +5,7 @@ title: "About"
 
 <img class="hub-photo" src="profile.jpg" alt="Photo of Yacine Bekka" width="96" height="96">
 
-I am a data scientist. My current focus is deployment-side evals of LLM systems, with a judge and a human audit. The [preprint](https://zenodo.org/records/24869690) (not peer reviewed) describes the framework.
+I am a data scientist. My current focus is deployment-side evals of LLM systems, with a judge and a human audit. The [preprint](https://zenodo.org/records/24869690) describes the framework.
 
 ## My path
 

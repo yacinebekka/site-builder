@@ -9,7 +9,7 @@ description: "Projects by Yacine Bekka: a framework for deployment-side evals of
 
 A framework to find which factor of a compound LLM system, such as the model, the prompt or the retriever, changes the quality of the output. An LLM judge scores every configuration, raters score a random audit of the tasks, and the Factor Table reports each main effect and interaction with the judge's bias.
 
-- **Status:** preprint, not peer reviewed. Sole author.
+- **Status:** preprint. Sole author.
 - **Method:** Prediction-Powered Inference with classical factorial ANOVA, with the task as the statistical unit. The estimator is classical. The paper adapts it to factorial grids and to planning a study.
 - **Evidence:** two public benchmarks with human ratings, Attributed QA and a news summarization grid. Not a production system.
 - **AI assistant:** an AI assistant was used in preparing the paper, and the paper says so.

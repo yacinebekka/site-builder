@@ -9,7 +9,7 @@ description: "Projets de Yacine Bekka : un cadre pour les evals de systèmes LLM
 
 Un cadre pour trouver quel facteur d'un système LLM composé, comme le modèle, le prompt ou le retriever, change la qualité de la sortie. Un juge LLM note chaque configuration, des annotateurs notent un audit aléatoire des tâches, et la Factor Table donne chaque effet principal et chaque interaction avec le biais du juge.
 
-- **Statut :** preprint, non relu par les pairs. Auteur unique.
+- **Statut :** preprint. Auteur unique.
 - **Méthode :** Prediction-Powered Inference avec l'ANOVA factorielle classique, avec la tâche comme unité statistique. L'estimateur est classique. Le papier l'adapte aux grilles factorielles et à la planification d'une étude.
 - **Preuves :** deux benchmarks publics avec notes humaines, Attributed QA et une grille de résumé d'articles de presse. Pas un système en production.
 - **Assistant IA :** un assistant IA a servi à préparer le papier, et le papier le dit.

@@ -8,10 +8,10 @@ description: "Yacine Bekka, data scientist indépendant en France, avec un focus
 <div class="hub-right">
 <p class="hub-label">&gt; me retrouver sur</p>
 <div class="badges">
-<a class="badge li" href="https://www.linkedin.com/in/yacine-bekka/"><b>LinkedIn</b><small>posts</small></a>
-<a class="badge x" href="https://x.com/y_bekka"><b>X</b><small>@y_bekka</small></a>
-<a class="badge yt" href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw"><b>YouTube</b><small>talks, slides</small></a>
-<a class="badge gh" href="https://github.com/yacinebekka"><b>GitHub</b><small>tout le code</small></a>
+<a class="badge li" href="https://www.linkedin.com/in/yacine-bekka/"><b>LinkedIn</b></a>
+<a class="badge x" href="https://x.com/y_bekka"><b>X</b></a>
+<a class="badge yt" href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw"><b>YouTube</b></a>
+<a class="badge gh" href="https://github.com/yacinebekka"><b>GitHub</b></a>
 </div>
 </div>
 </div>
@@ -23,7 +23,7 @@ description: "Yacine Bekka, data scientist indépendant en France, avec un focus
 <span class="tag">Focus actuel &middot; preprint</span>
 <h3>Quel facteur d'un système LLM compte ?</h3>
 <p>Vous avez changé le modèle, le prompt et le retriever, et votre juge LLM dit que la qualité a augmenté. Quel changement l'explique, et peut-on croire le juge ? Les deployment-side evals répondent avec un juge, un audit humain de tâches tirées au hasard, et une Factor Table des effets. Fondé sur la Prediction-Powered Inference et l'ANOVA factorielle.</p>
-<a class="btn go" href="https://zenodo.org/records/24869690">Lire le preprint</a><a class="btn" href="https://github.com/yacinebekka/deployment-side-evals">Code</a><a class="btn" href="https://github.com/yacinebekka/ppi-datasets">Données</a> <span class="note">non relu par les pairs</span>
+<a class="btn go" href="https://zenodo.org/records/24869690">Lire le preprint</a><a class="btn" href="https://github.com/yacinebekka/deployment-side-evals">Code</a><a class="btn" href="https://github.com/yacinebekka/ppi-datasets">Données</a>
 </div>
 <div class="card">
 <span class="tag">À tester &middot; à lire</span>

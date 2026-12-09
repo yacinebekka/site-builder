@@ -204,9 +204,9 @@ Note : The mean state-action value here is conditioned to following the policy d
 
 We aimed to test our agent and identify the optimal set of hyperparameters (exploration constant and number of simulations before making a decision). To account for potential interactions between these two hyperparameters and accommodate the stochastic nature of the game we approached this as a statistical inference problem rather than a stochastic optimization problem. _(I must admit, a personal bias might have influenced this choice, as I was eager to practice my experimental design skills.)_
 
-We collected samples of scores from agent with different combinations of the hyperparameters ($C \in [1/3, 1/\sqrt{2}, \sqrt{2}]$ and $sim \in [500,2500,2500]$) and performed a two-way ANOVA to test the effect of both factors and potential interactions between them.
+We collected samples of scores from agent with different combinations of the hyperparameters ($C \in [1/3, 1/\sqrt{2}, \sqrt{2}]$ and $sim \in [500,1000,2500]$) and performed a two-way ANOVA to test the effect of both factors and potential interactions between them.
 
-Surprisingly, the results shows an absence of statistical significance for the number of simulations ($\text{p-value} \approx 0.56$) but the exploration constant is significant $(\text{p-value} \approx 1.8\times10^{-6})$. There is no evidence of an interaction between the two factors ($\text{p-value} \approx 0.46$). See the power analysis in Appendix 2. 
+Surprisingly, the results shows an absence of statistical significance for the number of simulations ($\text{p-value} \approx 0.56$) but the exploration constant is significant $(\text{p-value} \approx 1.8\times10^{-6})$. We find no evidence of an interaction ($\text{p-value} \approx 0.46$). The design had more than 80% power for an interaction of Cohen's $f \approx 0.10$, about 3 points on average across cells (Appendix 2), so an interaction of that size or larger is not supported. 
 
 In terms of effect, the exploration constant have a tiny positive effect on score with $\eta^2\approx0.015$, post-hoc comparison shows that the effect is monotonic, resulting in $\approx +8$ points difference between $C=1/3$ and $C=\sqrt{2}$.
 # Discussion
