@@ -17,17 +17,17 @@ Contrôle déterministe (basé sur des règles et une logique conditionnelle) :
 
 - Question : Est-ce que cette donnée est une anomalie ?
 - Avantages : Facile à interpréter
-- Inconvénients : Les règles doivent être définis à la main et nécessitent une certaine connaissance du domaine métier
+- Inconvénients : Les règles doivent être définies à la main et nécessitent une certaine connaissance du domaine métier
 
-Contrôle probabiliste (détection d’anomalies, etc) :
+Contrôle probabiliste (détection d’anomalies, etc.) :
 
-- Question : Est-ce qu’il est probable que cette données soit une anomalie ?
-- Avantages : Ne nécessite pas des règles formelles
+- Question : Est-ce qu’il est probable que cette donnée soit une anomalie ?
+- Avantages : Ne nécessite pas de règles formelles
 - Inconvénients : Interprétabilité plus délicate (faux positif/faux négatif), théorie du monde clos et dépendance au niveau de qualité initiale
 
 Évidemment les deux approches ne sont pas opposées et peuvent se compléter
 
-Mais dans un souci de simplicité, je préfère me concentrer en premier lieu sur les contrôles déterministe
+Mais dans un souci de simplicité, je préfère me concentrer en premier lieu sur les contrôles déterministes
 
 Qui me permettent de transitionner plus facilement vers les autres étapes de la démarche qualité
 

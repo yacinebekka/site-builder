@@ -7,19 +7,19 @@ source: https://www.linkedin.com/posts/yacine-bekka_data-dataquality-digital-act
 source_kind: linkedin
 ---
 
-Have you already heard about "data reliability" ?
+Have you already heard about "data reliability"?
 
-I didn’t know about it either until I stumbled across it recently in my Linkedin feed so i looked into it :
+I didn’t know about it either until I stumbled across it recently in my LinkedIn feed so I looked into it:
 
- - Do you trust your hashtag#data ?
+ - Do you trust your #data?
 
- - If you ask them something will they tell the truth ?
+ - If you ask them something will they tell the truth?
 
- - Will they be there when you need them the most ?
+ - Will they be there when you need them the most?
 
 All of those aspects can be summarized by are your data reliable… 👏 
 
-"I got it but isn’t it the same than hashtag#dataquality ?" 🧐
+"I got it but isn’t it the same as #dataquality?" 🧐
 
 Almost, but with a small tweak. 
 
@@ -31,11 +31,11 @@ Data reliability is as important as data quality as it impacts all processes and
 
 With reliable data you will increase the knowledge you have on your company and your market which will lead to better business decisions.
 
-With unreliable data though, you will face issues with every hashtag#digital related initiatives.
+With unreliable data though, you will face issues with every #digital related initiative.
 
-It will prevents your company from having efficient operations and benefiting from the latest innovations in analytics and machine learning.
+It will prevent your company from having efficient operations and benefiting from the latest innovations in analytics and machine learning.
 
-Did you like this definition ?
+Did you like this definition?
 
 
 ![](post_9.jpg)

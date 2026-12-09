@@ -9,7 +9,7 @@ source_kind: linkedin
 
 Let me explain the process I use with my clients to manage their data quality 👇
 
-📜 Define initial standards for monitoring hashtag#dataquality
+📜 Define initial standards for monitoring #dataquality
 
 - Document business rules and derive associated data quality indicators
 - Define monitoring methodology (frequency, queries used, etc.)

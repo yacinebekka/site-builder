@@ -7,7 +7,7 @@ source: https://www.linkedin.com/posts/yacine-bekka_au-fait-est-ce-que-tu-as-suf
 source_kind: linkedin
 ---
 
-👨‍💼: "Au fait, est-ce que tu as suffisamment de budget pour la data quality"
+👨‍💼: "Au fait, est-ce que tu as suffisamment de budget pour la data quality ?"
 
 👨‍💼: "Tu es sûr ? N'hésite pas si tu as besoin de quoi que ce soit, on sait que c'est un sujet important, tout le Codir est derrière toi"
 
@@ -15,22 +15,22 @@ Je pense que ces deux phrases n'ont probablement jamais été prononcées par au
 
 Et peut-être à juste titre...
 
-Entre professionnels de la données, l'importance et les bénéfices d'une bonne qualité paraissent évident
+Entre professionnels de la donnée, l'importance et les bénéfices d'une bonne qualité paraissent évidents
 
 Mais pour le Codir, la qualité de données n'est que le sous-sujet d'un sous-sujet d'un sous-sujet,... au sein d'une problématique générale
 
 Comment gérer au mieux l'organisation ?
 
-Avec toutes les considérations que ça impliquent
+Avec toutes les considérations que ça implique
 
 Alors comment faire pour que des aspects, pourtant critiques comme la qualité de données, ne finissent pas par être négligés...
 
-Je pense qu'un des gros point faible de la data quality, c'est la difficulté de démontrer un ROI
+Je pense qu'un des gros points faibles de la data quality, c'est la difficulté de démontrer un ROI
 
-On connaît tous l’astuce du business case qualitatif (dont les projets data sont en général très friand)
+On connaît tous l’astuce du business case qualitatif (dont les projets data sont en général très friands)
 
 Mais avec le contexte économique actuel,
 
-Avoir la capacité de démontrer, de façon chiffré, qu'une amélioration de la qualité de données aura un impact bénéfique réel
+Avoir la capacité de démontrer, de façon chiffrée, qu'une amélioration de la qualité de données aura un impact bénéfique réel
 
-C'est peut-être une des clés pour permettre aux organisations de réaliser le potentiel de leur données.
+C'est peut-être une des clés pour permettre aux organisations de réaliser le potentiel de leurs données.

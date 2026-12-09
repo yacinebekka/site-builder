@@ -9,19 +9,19 @@ source_kind: linkedin
 
 La technique secrète pour créer de l’intérêt pour ton projet data 😱 !
 
-Est-ce que tu t’es déjà retrouvé en galère de budget ou que tu n’arrive pas à créer de l'intérêt pour ton projet data ?
+Est-ce que tu t’es déjà retrouvé en galère de budget ou que tu n’arrives pas à créer de l'intérêt pour ton projet data ?
 
-C'est une situation que j’ai moi même rencontré comme beaucoup d’autre je pense 😁
+C'est une situation que j’ai moi-même rencontrée comme beaucoup d’autres je pense 😁
 
 Et peu importe ton niveau de séniorité, tu vas sûrement devoir convaincre des gens de prêter attention à ce que tu veux faire
 
-Donc un conseil, sois bien attentif à ce poste !
+Donc un conseil, sois bien attentif à ce post !
 
 Bon alors ce secret… .
 
 La logique est très simple : Montre la douleur
 
-Si tu veux créer de l’intérêt à coup sûr, démontre comment ne PAS faire ce que tu propose est douloureux
+Si tu veux créer de l’intérêt à coup sûr, démontre comment ne PAS faire ce que tu proposes est douloureux
 
 Plus douloureux que le statu quo
 

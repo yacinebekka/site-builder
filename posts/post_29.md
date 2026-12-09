@@ -7,7 +7,7 @@ source: https://www.linkedin.com/posts/yacine-bekka_data-gestiondeprojet-dataman
 source_kind: linkedin
 ---
 
-Plusieurs MOIS et des dizaines de K€ dépensé pour RIEN ! 😱
+Plusieurs MOIS et des dizaines de K€ dépensés pour RIEN ! 😱
 
 Je vais te raconter une histoire VRAIE qui m’est arrivée sur un PROJET DATA qui n'aurait jamais dû être lancé....
 
@@ -15,13 +15,13 @@ Je travaillais sur la gouvernance et la qualité des données pour une grosse so
 
 Et avant même que je prenne mon poste, un projet de création d’un référentiel pour une nouvelle donnée avait été lancé.
 
-L'équipe projet avait passée environ 1 an à essayer de naviguer entre les conflits et la politique interne de l’entreprise (la données en question étant un sujet sensible) sans réel progrès
+L'équipe projet avait passé environ 1 an à essayer de naviguer entre les conflits et la politique interne de l’entreprise (la donnée en question étant un sujet sensible) sans réel progrès
 
-On avait même pas de définition claire de pour cette nouvelle donnée
+On avait même pas de définition claire pour cette nouvelle donnée
 
-Autant te dire que le référentiel n’était toujours pas prêt de voir le jour….
+Autant te dire que le référentiel n’était toujours pas près de voir le jour….
 
-Pour débloquer la situation, un atelier à donc été organisé par le chef de projet lors duquel les questions suivantes ont été posées :
+Pour débloquer la situation, un atelier a donc été organisé par le chef de projet lors duquel les questions suivantes ont été posées :
 
 • Pourquoi est-ce qu’on fait ce nouveau référentiel en fait ?
  

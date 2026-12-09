@@ -1,5 +1,5 @@
 ---
-title: "L'importance de s'attaquer au causes racines de la non-qualité"
+title: "L'importance de s'attaquer aux causes racines de la non-qualité"
 date: 2023-05-10
 categories: [Post]
 lang: fr
@@ -15,15 +15,15 @@ Je te propose de découvrir le point commun entre réparer un bateau qui coule e
 
 Pour une amélioration continue de la qualité, je pense qu'il est nécessaire d'avoir une approche radicale.
 
-Dans le sens ou notre approche doit adresser les causes racines à l'origine des problèmes de qualité
+Dans le sens où notre approche doit adresser les causes racines à l'origine des problèmes de qualité
 
 Et ne pas juste "rester en surface"
 
 Pour illustrer ce point, j'aime bien l’analogie du bateau….
 
-On imagine qu'on est sur bateau en mer et que la coque soit percée, le bateau commence donc à se remplir d'eau et à couler
+On imagine qu'on est sur un bateau en mer et que la coque soit percée, le bateau commence donc à se remplir d'eau et à couler
 
-Résoudre en "firefighting" les anomalies et l'équivalent de prendre un seau et de vider l'eau
+Résoudre en "firefighting" les anomalies est l'équivalent de prendre un seau et de vider l'eau
 
 C'est peut-être nécessaire dans certains cas afin d'éviter l'imminence du naufrage
 

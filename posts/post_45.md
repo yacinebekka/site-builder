@@ -11,16 +11,16 @@ source_kind: linkedin
 
 1. Valorisation par les coûts
 
-On va regarder ce que ça coûte de remplacer cette données en cas de perte ou les coûts de gestion/acquisition de cette donnée pour en déterminer la valeur
+On va regarder ce que ça coûte de remplacer cette donnée en cas de perte ou les coûts de gestion/acquisition de cette donnée pour en déterminer la valeur
 
 2. Valorisation intrinsèque
 
-La valorisation intrinsèque va évaluer la valeur de la donnée de façon indépendante à l'utilisation actuelle. On va déterminer la valeur "absolue" de la données en utilisant différents facteurs comme la rareté, la couverture, la qualité, etc
+La valorisation intrinsèque va évaluer la valeur de la donnée de façon indépendante à l'utilisation actuelle. On va déterminer la valeur "absolue" de la donnée en utilisant différents facteurs comme la rareté, la couverture, la qualité, etc
 
 3. Valorisation par le prix de marché
 
-Rarement possible en pratique, nécessite qu'il existe un marché pour cette données et que ce marché "price" la données correctement. On va ensuite utiliser le prix de marché pour valoriser notre donnée
+Rarement possible en pratique, nécessite qu'il existe un marché pour cette donnée et que ce marché "price" la donnée correctement. On va ensuite utiliser le prix de marché pour valoriser notre donnée
 
 4. Valorisation par l'utilité
 
-On va regarder à quel point cette donnée est utile pour déterminer sa valeur. Le plus elle impacte positivement les enjeux d'un individus ou d'une organisation le plus elle aura de valeur
+On va regarder à quel point cette donnée est utile pour déterminer sa valeur. Plus elle impacte positivement les enjeux d'un individu ou d'une organisation, plus elle aura de valeur

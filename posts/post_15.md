@@ -9,7 +9,7 @@ source_kind: linkedin
 
 Having trouble persuading your boss and team about the value of your data projects?
 
-I believe it's a situation most of data pros have experienced at some point.
+I believe it's a situation most data pros have experienced at some point.
 
 In such scenarios, my tactic is to clearly show how data can influence your boss's objectives and your organization's aspirations.
 
@@ -21,7 +21,7 @@ As an alternative, consider the qualitative side; I enjoy using simple visuals l
 
 By itself it may not secure a €1M budget, but if you can clearly establish the connection between data and management's goals,
 
-It will make everything else easier!
+it will make everything else easier!
 
 However, if the purpose remains unclear, progress will be considerably more challenging.
 

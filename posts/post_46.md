@@ -7,11 +7,11 @@ source: https://www.linkedin.com/posts/yacine-bekka_petite-%C3%A9nigme-pour-la-t
 source_kind: linkedin
 ---
 
-Petite énigme pour la team Linkedin
+Petite énigme pour la team LinkedIn
 
-Un logiciel de data quality, basé un algorithme de détection d'anomalies, permettant d'identifer les problème de qualité est à l'étude....
+Un logiciel de data quality, basé sur un algorithme de détection d'anomalies, permettant d'identifier les problèmes de qualité est à l'étude...
 
-Suite à des test sur des données historiques, on sait les choses suivantes :
+Suite à des tests sur des données historiques, on sait les choses suivantes :
 
 - Sur 10 anomalies, 9 sont marquées par le logiciel
 - Sur 10 entrées correctes, 2 sont marquées comme anomalies
@@ -20,4 +20,4 @@ Les affirmations ci-dessous sont-elles vraies ? Et pourquoi ?
 
 1. Si une entrée est marquée par le logiciel il y a 90% de probabilité que ce soit une anomalie.
 
-2. Une entrée correcte à 80% de probabilité de ne pas être marquée comme anomalie.
+2. Une entrée correcte a 80% de probabilité de ne pas être marquée comme anomalie.

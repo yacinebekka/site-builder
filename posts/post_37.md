@@ -13,18 +13,18 @@ Est-ce que tu as déjà entendu parler de SPC (Statistical Process Control) ?
 
 Pour résumer simplement, ça consiste à utiliser la statistique pour contrôler la stabilité d'un processus.
 
-À la base développées pour l'industrie, la plupart des méthodes de SPC reposent sur les principes suivant :
+À la base développées pour l'industrie, la plupart des méthodes de SPC reposent sur les principes suivants :
 
 • Dans un processus de fabrication stable, à entrée constante la variabilité en sortie va elle aussi être stable.
 • Tout écart trop important par rapport à la moyenne devrait donc être considéré comme une anomalie potentielle et être investigué.
 
 Avec l'émergence du paradigme "data-as-a-product", on pourrait avoir envie de faire la même chose pour nos données ?
 
-Et bien OUI et NON...
+Eh bien OUI et NON...
 
 NON car beaucoup de gens font l'erreur de vouloir vérifier directement les données avec ces méthodes.
 
-Exemple : Si une valeur du champ X de la table Y est à +/- 6 écart-types alors c'est une anomalie.
+Exemple : Si une valeur du champ X de la table Y est à +/- 6 écarts-types alors c'est une anomalie.
 
 Le problème c'est que nos données ne sont pas uniquement le produit d'un processus, mais aussi une représentation de la réalité.
 

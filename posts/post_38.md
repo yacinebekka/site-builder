@@ -17,7 +17,7 @@ Je vais te partager 3 méthodes que j'utilise pour définir et calculer un indic
 
 On va partir du postulat que tes indicateurs de qualité sont exprimés en % du nombre d'entrées totales d'un jeu de données
 
-• Moyenne des indicateurs (equi-pondération)
+• Moyenne des indicateurs (équi-pondération)
 
 Facile, tu fais la somme des indicateurs de qualité et tu divises par le nombre d'indicateurs de qualité
 

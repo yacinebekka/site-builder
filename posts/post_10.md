@@ -7,9 +7,9 @@ source: https://www.linkedin.com/posts/yacine-bekka_dataquality-datamanagement-d
 source_kind: linkedin
 ---
 
-Hey, it is well-known that data quality is not a big deal, right… ? 
+Hey, it is well-known that data quality is not a big deal, right…? 
 
-So let's look at 6 tips together to make sure it doesn't improve :
+So let's look at 6 tips together to make sure it doesn't improve:
 
 1. Treat data quality as a technical problem only
  
@@ -23,19 +23,19 @@ So let's look at 6 tips together to make sure it doesn't improve :
 
  - Do not define any systematic process for data quality management or any guidelines.
 
- 3. Focus only on theoritical aspects
+ 3. Focus only on theoretical aspects
 
 - Make sure to have all data quality dimensions quoted in the literature (60+) covered by your data quality process.
 
 - Make your process documentation highly complicated and full of jargon. This way, nobody will be able to contribute to it or understand the meanings and methodology of indicators.
 
- 4. Perform only data corrections, root cause don’t matters that much
+ 4. Perform only data corrections, root cause doesn’t matter that much
 
  - Focus all effort on data correction and firefighting quality issues where the "symptoms" occur.
 
  - Forget about root cause analysis and a holistic view of why we have an issue. It's completely unnecessary.
 
- 5. Treat all quality issue as the same no matter the business impacts
+ 5. Treat all quality issues as the same no matter the business impacts
 
  - The real business impact of quality issues is irrelevant; make sure not to prioritize the high impact ones.
 

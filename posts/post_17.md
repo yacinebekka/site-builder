@@ -1,5 +1,5 @@
 ---
-title: "Problème de qualité de données et désastre opérationel à la NASA"
+title: "Problème de qualité de données et désastre opérationnel à la NASA"
 date: 2023-04-03
 categories: [Post]
 lang: fr
@@ -7,19 +7,19 @@ source: https://www.linkedin.com/posts/yacine-bekka_saviez-vous-que-la-nasa-%C3%
 source_kind: linkedin
 ---
 
-Saviez-vous que la NASA à PERDU $125M à cause d’une MAUVAISE DATA QUALITY ?
+Saviez-vous que la NASA a PERDU $125M à cause d’une MAUVAISE DATA QUALITY ?
 
-La data quality n’est un sujet “sexy” pour tout le monde et peut parfois sembler loin de la réalité concrète.
+La data quality n’est pas un sujet “sexy” pour tout le monde et peut parfois sembler loin de la réalité concrète.
 
-Je vais donc vous raconter, comment la NASA à perdu $125M à cause d’une mauvaise qualité de données
+Je vais donc vous raconter comment la NASA a perdu $125M à cause d’une mauvaise qualité de données
 
-Le 11 décembre 1998, une sonde spatiale la NASA lance une sonde spatiale en direction de la planète Mars afin d’étudier l'atmosphère et le climat de Mars
+Le 11 décembre 1998, la NASA lance une sonde spatiale en direction de la planète Mars afin d’étudier l'atmosphère et le climat de Mars
 
-Le coût total de cette sonde à été évalué à $125M
+Le coût total de cette sonde a été évalué à $125M
 
 L’objectif étant de ramener des mesures et des données scientifiques sur l’atmosphère et le climat de la planète.
 
-Mais en Septembre 1999 au moment où la sonde devait entrer en orbite avec la planète, ils perdent tout contact avec l’appareil.
+Mais en septembre 1999 au moment où la sonde devait entrer en orbite avec la planète, ils perdent tout contact avec l’appareil.
 
 En fait l'équipe de navigation du Jet Propulsion Laboratory (JPL) a utilisé le système métrique pour tous ses calculs.
 

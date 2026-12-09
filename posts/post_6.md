@@ -7,11 +7,11 @@ source: https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-duplicat
 source_kind: linkedin
 ---
 
-We have all encountered duplicate hashtag#data in the course of our careers, let's see how we can deal with it ⬇️
+We have all encountered duplicate #data in the course of our careers, let's see how we can deal with it ⬇️
 
-🤔 What is a duplicates
+🤔 What is a duplicate
 
-In the context of enterprise hashtag#datamanagement, we can think of hashtag#duplicate data as a redundant representation of a business object (customer, invoice, material, etc.). An example with a customer referential might look like this :
+In the context of enterprise #datamanagement, we can think of #duplicate data as a redundant representation of a business object (customer, invoice, material, etc.). An example with a customer referential might look like this:
 
 Customer ID = 1 -> Customer Name = Jane, Doe -> Customer Status = Active
 Customer ID = 365 -> Customer Name = Jan Doe -> Customer Status = Payment Default
@@ -31,11 +31,11 @@ An efficient way to prevent duplicates is to include a "matching" step (which ca
 
 🪛 Correct duplicates
 
-Correcting duplicates is a complex process and requires several steps :
+Correcting duplicates is a complex process and requires several steps:
 - Identification (match duplicate records)
 - Grouping (cluster duplicates together)
 - Merging (keep the fittest record)
 
-Depending on the data and context, you may also need to manage the transfer of other business objects linked with the deduplicated business object. Full traceability of the correction process is also a best practise.
+Depending on the data and context, you may also need to manage the transfer of other business objects linked with the deduplicated business object. Full traceability of the correction process is also a best practice.
 
-hashtag#dataquality
+#dataquality

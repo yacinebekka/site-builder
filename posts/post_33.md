@@ -15,7 +15,7 @@ D'où l'importance de ne pas faire de la data quality en silo (champ d'action li
 
 Et d'associer la démarche qualité à une gouvernance
 
-Sans quoi tu risque de courir après les anomalies...
+Sans quoi tu risques de courir après les anomalies...
 
 
 ![](post_33.jpg)

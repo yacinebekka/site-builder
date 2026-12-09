@@ -7,11 +7,11 @@ source: https://www.linkedin.com/posts/yacine-bekka_4-business-drivers-of-data-q
 source_kind: linkedin
 ---
 
-Why does your organization need data quality in the first place ? Let me introduce you to 4 business drivers of data quality management 👇
+Why does your organization need data quality in the first place? Let me introduce you to 4 business drivers of data quality management 👇
 
 🎯 Operational excellence
 
-Improved hashtag#dataquality leads to more efficiency in your company's operations.
+Improved #dataquality leads to more efficiency in your company's operations.
 
 In a multinational company, data often needs to be collected from multiple sources (ERP, legacy, financial/accounting applications, etc.) for balance sheet calculations. With low data quality, this process becomes a nightmare as you have to check for duplicates, inconsistencies between sources, missing data, anomalies, etc., causing additional costs and delays.
 
@@ -21,11 +21,11 @@ High-quality data provided in a reliable manner helps in decision making by prov
 
 The commercial department of a multinational company decides to perform a simple analysis to find out which customer account accounts for the largest share of revenues. The invoices data are stored in ERP, while the customers (from the trade department's point of view) are stored in CRM. If the DQ is low, mapping CRM customers to ERP customers could be difficult (major customer LTD vs. major customer UK vs. major customer). In this case, some of the invoices made with this customer might not be included in the final analysis, which would affect the decisions based on this analysis.
 
-🚀 Enable innovation through hashtag#analytics and hashtag#machinelearning
+🚀 Enable innovation through #analytics and #machinelearning
 
 To quote SCOTT TAYLOR - The Data Whisperer, the golden rule for data is "garbage in, garbage out." Low data quality can prevent companies from leveraging AI and machine learning to stay ahead of the competition.
 
-Example : an automotive manufacturer wants to develop a new predictive maintenance service (parts replaced just-in-time before of failure), but when they review their service order database, they find that there are a large number of duplicates and missing data. If they use this data "as is" to train an hashtag#AI algorithm, the results will not be very efficient, and likely this service will not see the light of day.
+Example: an automotive manufacturer wants to develop a new predictive maintenance service (parts replaced just-in-time before failure), but when they review their service order database, they find that there are a large number of duplicates and missing data. If they use this data "as is" to train an #AI algorithm, the results will not be very efficient, and likely this service will not see the light of day.
 
 💵 Monetization of data
 

@@ -9,7 +9,7 @@ source_kind: linkedin
 
 Au fait, c'est quoi un “data manager” ? 🤔 
 
-Laisse-moi te présenter ce rôle, un peu moins connu du grand public mais qui est pourtant présent dans toutes la plupart des entreprises avec une stratégie data !
+Laisse-moi te présenter ce rôle, un peu moins connu du grand public mais qui est pourtant présent dans la plupart des entreprises avec une stratégie data !
 
 Parfois appelé aussi data governance manager ou data quality manager, le data manager est responsable de la gestion des données de l'entreprise.
 
@@ -17,31 +17,31 @@ Parfois appelé aussi data governance manager ou data quality manager, le data m
 
 Doucement j’y viens….
 
-Le but de la gestion de données c’est de faire en sorte que l’entreprise tire le meilleur parti de ses données en s’assurant qu’elles soit :
+Le but de la gestion de données c’est de faire en sorte que l’entreprise tire le meilleur parti de ses données en s’assurant qu’elles soient :
 
 - de bonne qualité
 
-- accessible aux bonne personnes
+- accessibles aux bonnes personnes
 
-- au bons endroits
+- aux bons endroits
 
-- et utilisées de manière optimales
+- et utilisées de manière optimale
 
-Pour que ce soit plus concret voilà une liste de tâches qu’un data manager peut-être amener à faire :
+Pour que ce soit plus concret voilà une liste de tâches qu’un data manager peut être amené à faire :
 
-- Définir le processus de création/modification/archivage d’une données dans un référentiel
+- Définir le processus de création/modification/archivage d’une donnée dans un référentiel
 
 - Effectuer un audit de la qualité de données
 
 - Mettre en place une démarche d’amélioration continue de la qualité des données
 
-- Définir les rôles et responsabilité autour des données (qui est responsable de quoi pour de quelle données)
+- Définir les rôles et responsabilités autour des données (qui est responsable de quoi pour quelles données)
 
-- Animer un réseau de référent data au sein des différents domaines métiers
+- Animer un réseau de référents data au sein des différents domaines métiers
 
 - Documenter le modèle de données conceptuel
 
-- Documenter les définitions, règles métiers, etc associées au données
+- Documenter les définitions, règles métiers, etc associées aux données
 
 C’est un acteur clé de la stratégie data d’une entreprise car il va faciliter et débloquer la création de valeur par les autres acteurs de la chaîne (data engineer, data analyst, data scientist, etc)
 

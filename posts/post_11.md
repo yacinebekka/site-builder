@@ -19,11 +19,11 @@ There are three significant ways that data can impact a company (assuming you're
 
 - Automation (AI): Innovation and operational improvement through automation for more value with less effort.
 
-- Avoiding operational disasters (data quality): Bad data quality can cause disasters like NASA's lost Mars Orbiter worth €125M due to a unit of measure error ! 😱
+- Avoiding operational disasters (data quality): Bad data quality can cause disasters like NASA's lost Mars Orbiter worth €125M due to a unit of measure error! 😱
 
 (The NASA disaster will be the topic of an upcoming post, so make sure to follow me if you don’t want to miss it 😉)
 
-All of these require the right peoples, tools, and processes to manage data end-to-end in your company.
+All of these require the right people, tools, and processes to manage data end-to-end in your company.
 
 Easy peasy, right? 😇
 

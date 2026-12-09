@@ -13,6 +13,6 @@ Le problème des business cases quali' c'est qu'ils peuvent paraître parfois pe
 
 On se dit que si les bénéfices ne sont pas mesurables, est-ce qu'ils vont réellement faire une différence pour l'organisation ?
 
-Pouvoir chiffrer les bénéfices du projet (même si ce n'est pas en €) plus de poids et rend le business case plus crédible
+Pouvoir chiffrer les bénéfices du projet (même si ce n'est pas en €) donne plus de poids et rend le business case plus crédible
 
 ![](post_43.jpg)

@@ -7,7 +7,7 @@ source: https://www.linkedin.com/posts/yacine-bekka_data-datamanagement-datagove
 source_kind: linkedin
 ---
 
-3 définitions SIMPLES pour POSER LES BASES quand tu parle DATA
+3 définitions SIMPLES pour POSER LES BASES quand tu parles DATA
 
 C'est pas toujours facile de parler data
 
@@ -17,12 +17,12 @@ On peut vite s'y mélanger les pinceaux, même pour les pros !
 
 Imagine quelqu'un qui n'est pas du domaine…
 
-Alors pour partir sur de bonnes base quand tu parle data avec quelqu'un qui n'est pas familier avec la terminologie
+Alors pour partir sur de bonnes bases quand tu parles data avec quelqu'un qui n'est pas familier avec la terminologie
 
 Je te propose ces trois définitions :
 
 • Données : Représentation digitale (çàd dans un SI) d'un objet ou d'un événement réel
 
-• Attribut : Représentation digitale d'une caractéristiques d'intérêt de notre objet/évènement
+• Attribut : Représentation digitale d'une caractéristique d'intérêt de notre objet/évènement
 
 • Modèle de données : Ensemble des attributs d'un objet/événement

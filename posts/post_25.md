@@ -15,9 +15,9 @@ La DATA FLOW MAP !
 
 En français, cartographie des flux de données, est une représentation visuelle des échanges de données entre les applications d’une organisation.
 
-Elle pour but de faciliter la compréhension des échanges de données entre les différents systèmes informatiques de l’entreprise
+Elle a pour but de faciliter la compréhension des échanges de données entre les différents systèmes informatiques de l’entreprise
 
-Niveaux de grains (du moins fin au plus fin):
+Niveaux de grains (du moins fin au plus fin) :
 
 - App-to-App et Process-by-process : Les flux de données entre applications sont représentés par processus métier
 
@@ -35,7 +35,7 @@ Comment créer une cartographie des flux de données à partir de zéro ?
 
 Ne vise pas la perfection du 1er coup, c’est impossible d'être exhaustif et précis dès le départ.
 
-Commence par ce qui est déjà connu et met en perspective les informations recueillies.
+Commence par ce qui est déjà connu et mets en perspective les informations recueillies.
 
 Plan étape par étape :
 
@@ -49,4 +49,4 @@ Plan étape par étape :
 
 - À partir des informations recueillies, tu crées les différents niveaux de cartographie des flux de données.
 
-L'objectif est d'obtenir rapidement une première version pour faciliter la suites des discussions sur l'architecture globale
+L'objectif est d'obtenir rapidement une première version pour faciliter la suite des discussions sur l'architecture globale
