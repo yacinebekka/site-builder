@@ -33,15 +33,44 @@ pre.term .out a:hover{color:#a02000}
 /* language switch at the top of the content, phone only */
 .lang-top{display:none}
 
-/* home: hub text, link row and work cards */
-.hub-photo{float:right; width:96px; height:96px; margin:2px 0 8px 14px;
-  border:4px ridge #ddd6c2; background:#cfc8b6}
-.hub-text{font-size:18px}
-.link-row{font-family:"Courier New",monospace; font-size:14.5px; line-height:1.9; clear:both}
-.link-row a{font-weight:bold}
-.card{border:2px groove #e6dfca; background:#fbf8ef; padding:10px 14px 4px; margin:0 0 14px}
-.card h3{margin-top:2px}
-.work-links{margin:-6px 0 14px}
+/* ---- home hub ---- */
+.hub-panel{display:flex; align-items:center; gap:18px; margin:0 0 18px; padding:12px 14px;
+  background:#fbf8ef; border:2px groove #e6dfca}
+.hub-photo{width:96px; height:96px; border:4px ridge #ddd6c2; background:#cfc8b6; flex:0 0 auto}
+.hub-right{flex:1 1 auto; min-width:0}
+.hub-label{font-family:"Courier New",monospace; font-size:13px; color:#8a5a1a; margin:0 0 8px}
+/* 88x31-style platform buttons */
+.badges{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:8px}
+.badge{display:block; text-decoration:none; border:2px outset #d8d2c0; padding:5px 6px 4px;
+  font-family:"Courier New",monospace; text-align:center; line-height:1.25; color:#fff}
+.badge:visited{color:#fff}
+.badge:hover{border-style:inset; color:#fff; filter:brightness(1.12)}
+.badge b{display:block; font-size:15px; letter-spacing:.03em}
+.badge small{display:block; font-size:11px; opacity:.88}
+.badge.li{background:#1d4f86} .badge.x{background:#222} .badge.yt{background:#a3241b} .badge.gh{background:#3b3f44}
+/* section headers written as commands */
+h2.cmd{font-family:"Courier New",Courier,monospace; font-size:19px; font-weight:bold; color:#211d16;
+  border-bottom:2px dashed #b7ad94; margin:22px 0 12px; padding-bottom:4px}
+h2.cmd .p{color:#2f6b2f; margin-right:6px}
+/* work cards */
+.cards{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; margin:0 0 6px}
+.card{border:2px groove #e6dfca; background:#fbf8ef; padding:10px 14px 12px}
+.card.wide{grid-column:1 / -1; border:3px double #1c2e5a; background:#fffdf6}
+.card h3{margin:2px 0 6px}
+.card p{margin:0 0 10px}
+.card .tag{font-family:"Courier New",monospace; font-size:11.5px; color:#a02000; letter-spacing:.06em; text-transform:uppercase}
+.btn{display:inline-block; font-family:"Courier New",monospace; font-size:13.5px; text-decoration:none;
+  color:#1c2e5a; background:#efe9d8; border:2px outset #d8d2c0; padding:3px 10px; margin:2px 6px 2px 0}
+.btn:visited{color:#1c2e5a}
+.btn:hover{border-style:inset; color:#a02000}
+.btn.go{background:#1c2e5a; color:#fffdf6; border-color:#3a4f86}
+.btn.go:visited{color:#fffdf6}
+.btn.go:hover{color:#ffe9a8}
+.note{font-family:"Courier New",monospace; font-size:12px; color:#6a6354}
+ul.listing.compact li{padding:6px 2px}
+ul.listing.compact .listing-title{font-size:16px}
+.more{font-family:"Courier New",monospace; font-size:14px; margin:8px 0 0}
+.teaser{font-size:17px; margin:0}
 .status{font-family:"Courier New",monospace; font-size:13.5px; color:#8a3a10}
 .sub{font-family:"Courier New",monospace; font-size:12px; color:#6a6354; text-align:center; margin:4px 0 0}
 /* legacy ASCII style (kept for any old refs) */
@@ -70,6 +99,7 @@ h1{font-family:"Times New Roman",serif; color:#1c2e5a; font-size:27px; margin:4p
 h2{font-family:"Times New Roman",serif; color:#1c2e5a; font-size:23px; margin:18px 0 10px;
   border-bottom:2px solid #1c2e5a; padding-bottom:3px}
 h3{font-family:"Times New Roman",serif; color:#1c2e5a; font-size:19px; margin:14px 0 4px}
+h4{font-family:"Times New Roman",serif; color:#1c2e5a; font-size:17px; margin:8px 0 2px}
 h1:first-child, h2:first-child, .lang-top + h1, .lang-top + h2{margin-top:0}
 .muted{color:#6a6354; font-style:italic}
 .role{font-weight:bold; color:#2f6b2f}
@@ -160,9 +190,11 @@ body.tr td.main{overflow:hidden; word-wrap:break-word; overflow-wrap:break-word}
   body.tr td.main{overflow-x:auto}      /* let math scroll horizontally */
   .masthead{padding:10px 12px}
   pre.term{font-size:12.5px; line-height:1.4}
-  .hub-photo{width:64px; height:64px; margin-left:10px}
-  .hub-text{font-size:16px}
-  .link-row{font-size:13.5px; line-height:1.8}
+  .hub-panel{gap:12px; padding:10px}
+  .hub-photo{width:64px; height:64px}
+  .badges{grid-template-columns:repeat(2, minmax(0,1fr)); gap:6px}
+  .cards{grid-template-columns:1fr}
+  h2.cmd{font-size:17px}
   body.home .masthead{padding:6px 10px}
   pre.term{white-space:pre-wrap}
   body.home pre.term{font-size:11px; line-height:1.3}

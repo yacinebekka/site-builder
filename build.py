@@ -169,7 +169,7 @@ def evals_block(posts, lang, rel):
     texts = [p for p in posts if p["section"] in TOP_SECTIONS and not p["external"]]
     if not texts:
         return ""
-    head = "### Recent writing" if lang == "en" else "### Textes récents"
+    head = "#### Recent writing" if lang == "en" else "#### Textes récents"
     items = [f"- [{p['title']}]({rel}blog/{p['slug']}.html) ({p['date_str']})" for p in texts]
     return head + "\n\n" + "\n".join(items) + "\n"
 
@@ -178,6 +178,21 @@ def page_url(out_rel: str) -> str:
     """Absolute URL of a built page (index.html -> its folder)."""
     path = out_rel[:-len("index.html")] if out_rel.endswith("index.html") else out_rel
     return SITE["base_url"] + quote(path)
+
+
+FEATURED_SLOT = "<!-- featured -->"
+
+
+def featured_block(posts, lang, rel):
+    """HTML list of the featured archive posts, for the home page."""
+    by_slug = {p["slug"]: p for p in posts}
+    items = []
+    for slug in FEATURED:
+        p = by_slug.get(slug)
+        if p:
+            items.append(f'<li><a class="listing-title" href="{rel}blog/{p["slug"]}.html" hreflang="{p["lang"]}">{p["title"]}</a>'
+                         f'<span class="listing-meta">{p["lang"].upper()} &middot; {p["date"].year}</span></li>')
+    return '<ul class="listing compact">\n' + "\n".join(items) + "\n</ul>"
 
 
 def render(tpl: str, out_rel: str, pair: str = None, **ctx):
@@ -245,6 +260,7 @@ def build():
             continue
         meta, body = split_front_matter(f.read_text(encoding="utf-8"))
         body = body.replace(EVALS_SLOT, evals_block(posts, lang, rel="../" * out_rel.count("/")))
+        body = body.replace(FEATURED_SLOT, featured_block(posts, lang, rel="../" * out_rel.count("/")))
         render("page.html", out_rel, pair=pair, active=active, body_class=body_class,
                lang=lang, description=meta.get("description", ""),
                page_title=meta.get("title", ""), subtitle=meta.get("subtitle", ""),

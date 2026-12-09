@@ -3,46 +3,54 @@ title: ""
 description: "Yacine Bekka, independent data scientist in France, currently focused on evals for LLM systems. Projects, preprint, code and data."
 ---
 
-## Work {#work}
-
-<div class="card" markdown="1">
-
-### Deployment-side evals
-
-A framework to find which factor of a compound LLM system matters. An LLM judge scores every output, raters audit a random sample of tasks, and one Factor Table gives the effect of each factor and interaction, with intervals and tests. Built on Prediction-Powered Inference and factorial ANOVA.
-
-[Preprint](https://zenodo.org/records/24869690) (not peer reviewed) · [Code](https://github.com/yacinebekka/deployment-side-evals) · [Data](https://github.com/yacinebekka/ppi-datasets)
-
+<div class="hub-panel">
+<img class="hub-photo" src="profile.jpg" alt="Photo of Yacine Bekka" width="96" height="96">
+<div class="hub-right">
+<p class="hub-label">&gt; find me on</p>
+<div class="badges">
+<a class="badge li" href="https://www.linkedin.com/in/yacine-bekka/"><b>LinkedIn</b><small>posts</small></a>
+<a class="badge x" href="https://x.com/y_bekka"><b>X</b><small>@y_bekka</small></a>
+<a class="badge yt" href="https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw"><b>YouTube</b><small>talks, slides</small></a>
+<a class="badge gh" href="https://github.com/yacinebekka"><b>GitHub</b><small>all the code</small></a>
+</div>
+</div>
 </div>
 
-<div class="card" markdown="1">
+<h2 class="cmd" id="work"><span class="p">$</span> ls ~/work</h2>
 
-### Yahtzee agent
-
-A Monte-Carlo Tree Search agent that plays in your browser. The report is a 3 by 3 factorial experiment with a power analysis and a two-way ANOVA.
-
-[Play](https://yacinebekka.github.io/YathzeeMCTSAgent/) · [Report](TR%20-%20Yahtzee%20MCTS.html) · [Source](https://github.com/yacinebekka/YathzeeMCTSAgent)
-
+<div class="cards">
+<div class="card wide">
+<span class="tag">Current focus &middot; preprint</span>
+<h3>Which factor of an LLM system matters?</h3>
+<p>You changed the model, the prompt and the retriever, and your LLM judge says quality went up. Which change did it, and can you trust the judge? Deployment-side evals answer with a judge, a human audit of random tasks, and one Factor Table of effects. Built on Prediction-Powered Inference and factorial ANOVA.</p>
+<a class="btn go" href="https://zenodo.org/records/24869690">Read the preprint</a><a class="btn" href="https://github.com/yacinebekka/deployment-side-evals">Code</a><a class="btn" href="https://github.com/yacinebekka/ppi-datasets">Data</a> <span class="note">not peer reviewed</span>
+</div>
+<div class="card">
+<span class="tag">Play it &middot; read it</span>
+<h3>Yahtzee agent</h3>
+<p>A Monte-Carlo Tree Search agent that plays Yahtzee in your browser, with no server. Play against it or ask it for hints. The technical report models the game as a Markov decision process and tests the agent with a 3 by 3 factorial experiment, a power analysis and a two-way ANOVA.</p>
+<a class="btn go" href="https://yacinebekka.github.io/YathzeeMCTSAgent/">Play in your browser</a><a class="btn" href="TR%20-%20Yahtzee%20MCTS.html">Technical report</a><a class="btn" href="https://github.com/yacinebekka/YathzeeMCTSAgent">Source</a>
+</div>
+<div class="card">
+<span class="tag">Try it</span>
+<h3>Option pricer</h3>
+<p>CRR binomial tree pricing for European and American options, with the tree drawn on screen. Runs in your browser.</p>
+<a class="btn go" href="option-pricer/">Open the pricer</a><a class="btn" href="https://github.com/yacinebekka/option-pricer">Code</a>
+</div>
 </div>
 
-<div class="card" markdown="1">
+<p class="more"><a href="projects.html">All projects and repositories &rarr;</a></p>
 
-### Option pricer
-
-CRR binomial tree pricing for European and American options, in your browser.
-
-[Open](option-pricer/) · [Code](https://github.com/yacinebekka/option-pricer)
-
-</div>
+<h2 class="cmd" id="writing"><span class="p">$</span> ls ~/blog</h2>
 
 <!-- writing -->
 
-[All projects](projects.html).
+#### From the archive: data quality, 2022 to 2024
 
-## Path
+<!-- featured -->
 
-I started at 16 as a sales apprentice in a motorbike dealership. Temp work as an SAP data analyst at Unilever France led to Bio-Rad Laboratories, then to Alstom as a data manager, then to freelance work for Groupe SeLoger and Technip Energies. Along the way I studied again, by distance learning.
+<p class="more"><a href="blog.html">All 50 posts &rarr;</a></p>
 
-**M.Sc. Data Science**, University of Colorado Boulder. **B.A. Mathematics**, Southern New Hampshire University. Completed in March 2026.
+<h2 class="cmd" id="about"><span class="p">$</span> cat ~/about</h2>
 
-[Full story](about.html)
+<p class="teaser">Sold scooters at 16. Then SAP data at Unilever, data management at Alstom, freelance work, and two degrees by distance learning, all the way to statistics for LLM judges. <a href="about.html">The long way round &rarr;</a></p>
