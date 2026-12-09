@@ -42,30 +42,14 @@
 {%- set contact_href = rel ~ ('contact.html' if en else 'fr/contact.html') %}
   <tr>
     <td class="masthead{% if active == 'home' %} hub{% endif %}" colspan="2">
-{%- if active == 'home' %}
-<div class="hub-wrap">
-<pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; <a href="{{ about_href }}">{% if en %}Yacine Bekka, independent data scientist, France{% else %}Yacine Bekka, data scientist indépendant, France{% endif %}</a></span>
-<span class="prompt">$</span> cat now
-<span class="out">&gt; <a href="#work">{% if en %}I work on evals for LLM systems.{% else %}Je travaille sur les evals de systèmes LLM.{% endif %}</a></span>
-<span class="prompt">$</span> ls work/
-<span class="out">&gt; <a href="{{ site.preprint }}">preprint</a>   <a href="{{ site.code }}">code</a>   <a href="{{ site.data }}">data</a></span>
-<span class="prompt">$</span> ls elsewhere/
-<span class="out">&gt; <a href="{{ site.linkedin }}">linkedin</a>   <a href="{{ site.x }}">x</a>   <a href="{{ site.youtube }}">youtube</a>   <a href="{{ site.github }}">github</a></span>
-<span class="prompt">$</span> ls ~/
-<span class="out">&gt; <a href="{{ about_href }}">about/</a>   <a href="{{ blog_href }}">blog/</a>   <a href="{{ proj_href }}">portfolio/</a>   <a href="{{ contact_href }}">contact/</a></span>
-<span class="prompt">$</span> <span class="cursor">_</span></pre>
-<img class="hub-photo" src="{{ rel }}profile.jpg" alt="{% if en %}Photo of Yacine{% else %}Photo de Yacine{% endif %}" width="112" height="112">
-</div>
-{%- else %}
+
 <pre class="term"><span class="prompt">$</span> whoami
 <span class="out">&gt; <a href="{{ home_href }}">yacine bekka</a></span>
 <span class="prompt">$</span> cat /etc/motd
-<span class="out">&gt; {% if en %}evals for LLM systems, notes and projects{% else %}evals de systèmes LLM, notes et projets{% endif %}</span>
+<span class="out">&gt; {% if en %}evals for LLM systems, with a judge and a human audit{% else %}evals de systèmes LLM, avec un juge et un audit humain{% endif %}</span>
 <span class="prompt">$</span> ls ~/
 <span class="out">&gt; <a href="{{ about_href }}">about/</a>   <a href="{{ blog_href }}">blog/</a>   <a href="{{ proj_href }}">portfolio/</a>   <a href="{{ contact_href }}">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>
-{%- endif %}
     </td>
   </tr>
 
@@ -74,9 +58,9 @@
       <p class="navhd">{% if lang == 'en' %}Navigation{% else %}Navigation{% endif %}</p>
       <ul>
         {% if lang == 'en' %}
-          {% set navitems = [('home','Home','index.html'),('about','About','about.html'),('blog','Blog','blog.html'),('projects','Portfolio','projects.html'),('contact','Contact','contact.html')] %}
+          {% set navitems = [('home','Home','index.html'),('blog','Blog','blog.html'),('projects','Portfolio','projects.html'),('about','About','about.html'),('contact','Contact','contact.html')] %}
         {% else %}
-          {% set navitems = [('home','Accueil','fr/index.html'),('about','À propos','fr/about.html'),('blog','Blog','blog.html'),('projects','Portfolio','fr/projects.html'),('contact','Contact','fr/contact.html')] %}
+          {% set navitems = [('home','Accueil','fr/index.html'),('blog','Blog','blog.html'),('projects','Portfolio','fr/projects.html'),('about','À propos','fr/about.html'),('contact','Contact','fr/contact.html')] %}
         {% endif %}
         {% for key,label,href in navitems %}
           {% if active == key %}<li class="here"><span>{{ label }}</span></li>

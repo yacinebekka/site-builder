@@ -1,9 +1,11 @@
 ---
-description: "À propos de Yacine Bekka : d'un apprentissage dans la vente à 16 ans à la gestion de données, au freelance et à des diplômes en maths et en data science."
+description: "À propos de Yacine Bekka : d'un apprentissage dans la vente à 16 ans à la gestion de données, au freelance, à des diplômes en maths et en data science, et aux evals de systèmes LLM."
 title: "À propos"
 ---
 
-Salut ! Moi c'est **Yacine Bekka**.
+<img class="hub-photo" src="../profile.jpg" alt="Photo de Yacine Bekka" width="96" height="96">
+
+Mon travail actuel porte sur les deployment-side evals de systèmes LLM, avec un juge et un audit humain. Le [preprint](https://zenodo.org/records/24869690) (non relu par les pairs) décrit le cadre.
 
 ## Mon parcours
 
@@ -14,12 +16,14 @@ Salut ! Moi c'est **Yacine Bekka**.
 - Je pars ensuite chez Bio-Rad Laboratories, puis chez Alstom pour un poste de data manager (plutôt de l'architecture technique que du management d'équipe).
 - Après environ 2 ans chez Alstom, je passe en freelance et je travaille avec différents clients (Groupe SeLoger, Technip Energies, etc.).
 
-À un moment, j'ai envie de comprendre les aspects techniques plus en profondeur, pas juste les outils, mais les maths en dessous. Je décide donc de reprendre mes études, mais je comprends vite que le système éducatif français n'est pas vraiment adapté à la formation continue des adultes. Je jette alors mon dévolu outre-Atlantique, où je peux reprendre un cursus complet via l'enseignement à distance : un bachelor de maths, puis un master en data science. Je termine cette reprise d'études en mars 2026.
+À un moment, j'ai envie de comprendre les aspects techniques plus en profondeur, pas juste les outils, mais les maths en dessous. Je décide donc de reprendre mes études, mais je comprends vite que le système éducatif français n'est pas vraiment adapté à la formation continue des adultes. Je jette alors mon dévolu outre-Atlantique, où je peux reprendre un cursus complet via l'enseignement à distance : un bachelor de maths, puis un master en data science. J'ai obtenu les deux en mars 2026. Depuis, je travaille sur les evals de systèmes LLM, et ce travail a mené au cadre du preprint.
 
 ## Diplômes
 
-- **M.Sc. Data Science**, University of Colorado Boulder (obtenu)
-- **B.A. Mathematics**, Southern New Hampshire University (obtenu)
+- **M.Sc. Data Science**, University of Colorado Boulder
+- **B.A. Mathematics**, Southern New Hampshire University
+
+Obtenus en mars 2026.
 
 ## Hors écran
 

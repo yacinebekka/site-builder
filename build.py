@@ -228,12 +228,12 @@ def build():
     # (src, out_rel, active, body_class, lang, pair)
     # pair = out_rel of the same page in the other language; None = no toggle.
     pages = [
-        ("index.md",        "index.html",                 "home",     None, "en", "fr/index.html"),
+        ("index.md",        "index.html",                 "home",     "home", "en", "fr/index.html"),
         ("about.md",        "about.html",                 "about",    None, "en", "fr/about.html"),
         ("projects.md",     "projects.html",              "projects", None, "en", "fr/projects.html"),
         ("contact.md",      "contact.html",               "contact",  None, "en", "fr/contact.html"),
         ("tr_yahtzee.md",   "TR - Yahtzee MCTS.html",     "projects", "tr", "en", None),
-        ("fr/index.md",     "fr/index.html",              "home",     None, "fr", "index.html"),
+        ("fr/index.md",     "fr/index.html",              "home",     "home", "fr", "index.html"),
         ("fr/about.md",     "fr/about.html",              "about",    None, "fr", "about.html"),
         ("fr/projects.md",  "fr/projects.html",           "projects", None, "fr", "projects.html"),
         ("fr/contact.md",   "fr/contact.html",            "contact",  None, "fr", "contact.html"),
