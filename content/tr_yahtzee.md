@@ -206,7 +206,7 @@ We aimed to test our agent and identify the optimal set of hyperparameters (expl
 
 We collected samples of scores from agent with different combinations of the hyperparameters ($C \in [1/3, 1/\sqrt{2}, \sqrt{2}]$ and $sim \in [500,2500,2500]$) and performed a two-way ANOVA to test the effect of both factors and potential interactions between them.
 
-Surprisingly, the results shows an absence of statistical significance for the number of simulations ($\text{p-value} \approx 0.56$) but the exploration constant is significant $(\text{p-value} \approx 1.8\times10^{-6})$. Interaction between factors is very unlikely ($\text{p-value} \approx 0.46$). 
+Surprisingly, the results shows an absence of statistical significance for the number of simulations ($\text{p-value} \approx 0.56$) but the exploration constant is significant $(\text{p-value} \approx 1.8\times10^{-6})$. There is no evidence of an interaction between the two factors ($\text{p-value} \approx 0.46$). See the power analysis in Appendix 2. 
 
 In terms of effect, the exploration constant have a tiny positive effect on score with $\eta^2\approx0.015$, post-hoc comparison shows that the effect is monotonic, resulting in $\approx +8$ points difference between $C=1/3$ and $C=\sqrt{2}$.
 # Discussion
