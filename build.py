@@ -28,6 +28,10 @@ SITE = {
     "github":   "https://github.com/yacinebekka",
     "linkedin": "https://www.linkedin.com/in/yacine-bekka/",
     "youtube":  "https://www.youtube.com/channel/UCzQQNkhty1PZMvqYbUj_RVw",
+    "x":        "https://x.com/y_bekka",
+    "preprint": "https://zenodo.org/records/24869690",
+    "code":     "https://github.com/yacinebekka/deployment-side-evals",
+    "data":     "https://github.com/yacinebekka/ppi-datasets",
     "year":     datetime.date.today().year,
 }
 # ------------------------------------------------------------------------
@@ -138,11 +142,26 @@ def load_posts():
             "date":         d,
             "date_str":     d.strftime("%b %d, %Y"),
             "categories":   cats,
+            "section":      meta.get("section", "archive"),
             "reading_time": reading_time(body),
             "html":         md_to_html(body),
         })
     posts.sort(key=lambda x: x["date"], reverse=True)
     return posts
+
+
+EVALS_SLOT = "<!-- evals-texts -->"
+
+
+def evals_block(posts, lang, rel):
+    """Markdown list of the long texts in the blog's Evals section, newest
+    first, for the home page. Empty (so the heading is hidden) while none."""
+    texts = [p for p in posts if p["section"] == "evals"]
+    if not texts:
+        return ""
+    head = "### Long texts on evals" if lang == "en" else "### Textes longs sur les evals"
+    items = [f"- [{p['title']}]({rel}blog/{p['slug']}.html) ({p['date_str']})" for p in texts]
+    return head + "\n\n" + "\n".join(items) + "\n"
 
 
 def render(tpl: str, out_rel: str, **ctx):
@@ -176,10 +195,12 @@ def build():
     # None = no language toggle shown.
     pages = [
         ("index.md",        "index.html",                 "home",     None, "fr", "en/index.html"),
+        ("about.md",        "about.html",                 "about",    None, "fr", "en/about.html"),
         ("projects.md",     "projects.html",              "projects", None, "fr", "en/projects.html"),
         ("contact.md",      "contact.html",               "contact",  None, "fr", "en/contact.html"),
         ("tr_yahtzee.md",   "TR - Yahtzee MCTS.html",     "projects", "tr", "en", None),
         ("en/index.md",     "en/index.html",              "home",     None, "en", "../index.html"),
+        ("en/about.md",     "en/about.html",              "about",    None, "en", "../about.html"),
         ("en/projects.md",  "en/projects.html",           "projects", None, "en", "../projects.html"),
         ("en/contact.md",   "en/contact.html",            "contact",  None, "en", "../contact.html"),
     ]
@@ -188,6 +209,7 @@ def build():
         if not f.exists():
             continue
         meta, body = split_front_matter(f.read_text(encoding="utf-8"))
+        body = body.replace(EVALS_SLOT, evals_block(posts, lang, rel="../" * out_rel.count("/")))
         render("page.html", out_rel, active=active, body_class=body_class,
                lang=lang, lang_swap_href=lang_swap,
                page_title=meta.get("title", ""), subtitle=meta.get("subtitle", ""),

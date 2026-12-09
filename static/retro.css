@@ -25,6 +25,21 @@ pre.term .prompt{color:#2f6b2f; font-weight:bold; margin-right:4px}
 pre.term .out{color:#3a352a}
 pre.term .cursor{color:#211d16; background:#211d16; animation:blink 1s steps(2,start) infinite}
 @keyframes blink{to{background:transparent; color:transparent}}
+pre.term .out a{color:#1a3fae}
+pre.term .out a:visited{color:#5a2a8a}
+pre.term .out a:hover{color:#a02000}
+
+/* home hub: terminal block with the photo beside it */
+.hub-wrap{display:flex; align-items:flex-start; justify-content:space-between; gap:18px}
+.hub pre.term{font-size:16px; line-height:1.5; flex:1 1 auto; min-width:0}
+.hub-photo{border:5px ridge #ddd6c2; background:#cfc8b6; display:block; flex:0 0 auto}
+
+/* language switch at the top of the content, phone only */
+.lang-top{display:none}
+
+/* home: the work entries */
+.work-links{margin:-6px 0 14px}
+.status{font-family:"Courier New",monospace; font-size:13.5px; color:#8a3a10}
 .sub{font-family:"Courier New",monospace; font-size:12px; color:#6a6354; text-align:center; margin:4px 0 0}
 /* legacy ASCII style (kept for any old refs) */
 pre.ascii{margin:0; text-align:center; color:#27314f; font-family:"Courier New",Courier,monospace;
@@ -52,7 +67,7 @@ h1{font-family:"Times New Roman",serif; color:#1c2e5a; font-size:27px; margin:4p
 h2{font-family:"Times New Roman",serif; color:#1c2e5a; font-size:23px; margin:18px 0 10px;
   border-bottom:2px solid #1c2e5a; padding-bottom:3px}
 h3{font-family:"Times New Roman",serif; color:#1c2e5a; font-size:19px; margin:14px 0 4px}
-h1:first-child, h2:first-child{margin-top:0}
+h1:first-child, h2:first-child, .lang-top + h1, .lang-top + h2{margin-top:0}
 .muted{color:#6a6354; font-style:italic}
 .role{font-weight:bold; color:#2f6b2f}
 .role.night{color:#7a3b7a}
@@ -131,14 +146,20 @@ body.tr td.main{overflow:hidden; word-wrap:break-word; overflow-wrap:break-word}
   body{padding:10px 6px 24px; font-size:16px}
   table.page, table.page > tbody, table.page > tbody > tr, table.page > tbody > tr > td{
     display:block; width:auto}
+  /* content first, sidebar after it: the terminal block is the nav on a phone */
+  table.page > tbody > tr{display:flex; flex-direction:column}
   table.page > tbody > tr > td.nav{
-    width:auto; border-bottom:2px groove #fff; padding:10px 14px}
+    order:2; width:auto; border-top:2px groove #fff; padding:10px 14px}
+  .lang-top{display:block; text-align:right; margin:0 0 6px}
   table.page > tbody > tr > td.nav ul{margin-bottom:8px}
   /* on phone the colgroup widths shouldn't matter, but force unfix */
   table.page{table-layout:auto}
   body.tr td.main{overflow-x:auto}      /* let math scroll horizontally */
   .masthead{padding:10px 12px}
   pre.term{font-size:12.5px; line-height:1.4}
+  .hub-wrap{display:block}
+  .hub pre.term{font-size:13.5px; white-space:pre-wrap}
+  .hub-photo{width:72px; height:72px; margin-top:8px}
   h1{font-size:23px}
   h2{font-size:20px}
 }
@@ -146,6 +167,7 @@ body.tr td.main{overflow:hidden; word-wrap:break-word; overflow-wrap:break-word}
 /* very small (<420px): shrink masthead text further */
 @media (max-width:420px){
   pre.term{font-size:11.5px}
+  .hub pre.term{font-size:13px}
   pre.ascii{font-size:11px}
   body{font-size:15.5px}
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Option pricer — binomial tree (CRR)</title>
+<title>Option pricer: binomial tree (CRR)</title>
 <link rel="stylesheet" href="../retro.css">
 <style>
   .op-form{display:grid; grid-template-columns:max-content 1fr; gap:6px 14px; max-width:560px; margin:14px 0}
@@ -46,11 +46,11 @@
   <tr>
     <td class="masthead" colspan="2">
 <pre class="term"><span class="prompt">$</span> whoami
-<span class="out">&gt; yacine bekka</span>
+<span class="out">&gt; <a href="../index.html">yacine bekka</a></span>
 <span class="prompt">$</span> ./option-pricer --help
-<span class="out">&gt; CRR binomial tree &mdash; european &amp; american calls/puts</span>
+<span class="out">&gt; CRR binomial tree, European and American calls and puts</span>
 <span class="prompt">$</span> ls ~/
-<span class="out">home/   blog/   portfolio/   contact/</span>
+<span class="out">&gt; <a href="../about.html">about/</a>   <a href="../blog.html">blog/</a>   <a href="../projects.html">portfolio/</a>   <a href="../contact.html">contact/</a></span>
 <span class="prompt">$</span> <span class="cursor">_</span></pre>
     </td>
   </tr>
@@ -100,7 +100,7 @@
   <div class="row"><button class="op-btn" type="submit">Compute fair value</button></div>
 </form>
 
-<div class="op-out" id="out">—</div>
+<div class="op-out" id="out">...</div>
 
 <div class="tree-wrap" id="tree-wrap">
   <div id="tree-host"></div>
@@ -130,7 +130,7 @@
  *     u, d, p, dt,
  *     S: [t][j],        // asset prices,  t = 0..N, j = 0..t
  *     V: [t][j],        // option values
- *     early: [t][j],    // bool — true iff early exercise is strictly optimal
+ *     early: [t][j],    // bool: true iff early exercise is strictly optimal
  *   }
  */
 function buildTree(opts) {
